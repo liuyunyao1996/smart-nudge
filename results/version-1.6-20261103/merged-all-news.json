@@ -1,0 +1,1300 @@
+﻿{
+    "schema_version":  "merged-all-news-v1.0.0",
+    "merge_id":  "merged-poc-20261103T022658Z",
+    "status":  "partial",
+    "generated_at":  "2026-11-03T02:28:52.9707966+00:00",
+    "source_runs":  [
+                        "poc-20261103T020954Z-c7962b",
+                        "poc-20261103T021926Z-363ced"
+                    ],
+    "search_window":  {
+                          "start_date":  "2026-10-20",
+                          "end_date":  "2026-11-03",
+                          "timezone":  "Asia/Hong_Kong"
+                      },
+    "window":  {
+                   "start_date":  "2026-10-26",
+                   "end_date":  "2026-11-03",
+                   "timezone":  "Asia/Hong_Kong"
+               },
+    "counts":  {
+                   "eligible_source_item_id_union":  18,
+                   "semantic_events":  16,
+                   "included_events":  14,
+                   "not_selected_events":  2
+               },
+    "eligible_source_records":  [
+                                    {
+                                        "source_item_id":  "src-0d8408deb990",
+                                        "title":  "Sun Life Asia research identifies succession-planning and heir-readiness gaps among Asian family businesses",
+                                        "publisher":  "Sun Life Financial",
+                                        "published_date":  "2026-10-26",
+                                        "grounded_note":  "Sun Life Asia reported that 78% of surveyed family-business participants said the next generation was willing to take over, but only 26% had a fully developed succession plan. Among respondents whose next generation was not fully willing to succeed, 39% cited inadequate preparation or experience, up from 28% in 2025. The research also found that 56% had obtained professional legacy-planning advice, indicating demand for wealth-transfer and succession services despite limited completion of formal plans.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.sunlife.com/en/newsroom/news-releases/announcement/two-thirds-of-family-businesses-in-asia-say-fair-inheritance-does-not-mean-equal-inheritance/124148/",
+                                                                 "title":  "Sun Life Asia research identifies succession-planning and heir-readiness gaps among Asian family businesses",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "asia",
+                                        "market":  "Asia",
+                                        "entities":  [
+                                                         "Sun Life",
+                                                         "Sun Life Asia",
+                                                         "Sun Life Financial"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "research_thought_leadership",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-2c105e0096ce",
+                                        "title":  "2026 Financial Street Forum insurance conference focuses on technology, inclusive and pension insurance",
+                                        "publisher":  "Insurance Association of China",
+                                        "published_date":  "2026-10-26",
+                                        "grounded_note":  "The Insurance Association of China reported that the 2026 Financial Street Forum insurance conference was held in Beijing on 20–21 October with participation from NFRA Vice Commissioner Cong Lin and other government and industry representatives. The programme organised dedicated forums on technology insurance, inclusive insurance and pension insurance, alongside catastrophe insurance, while the association’s president released its Fifteenth Five-Year Plan industry research; the report records sector priorities and forum outcomes rather than a final rule.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/10/26/art_22_109336.html",
+                                                                 "title":  "2026 Financial Street Forum insurance conference focuses on technology, inclusive and pension insurance",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "association",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "Insurance Association of China",
+                                                         "National Financial Regulatory Administration",
+                                                         "Cong Lin",
+                                                         "Zhao Yulong",
+                                                         "Beijing Municipal People\u0027s Government",
+                                                         "Financial Street Forum"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-5872b101d32c",
+                                        "title":  "Hong Kong Insurance Authority plans tighter oversight of premium financing as risk concerns emerge",
+                                        "publisher":  "South China Morning Post",
+                                        "published_date":  "2026-10-26",
+                                        "grounded_note":  "The Hong Kong Insurance Authority is preparing to strengthen oversight of premium-financing arrangements after identifying practices that may expose policyholders to inadequately disclosed leverage and repayment risks. The report points to lenders lowering financing thresholds and insufficient risk disclosure, indicating that the contemplated response concerns the conduct and controls surrounding financed insurance purchases rather than a general restriction on insurance sales. The source describes a planned regulatory tightening; it does not establish that final requirements were already enacted on the publication date.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.scmp.com/topics/hong-kong-insurance-authority",
+                                                                 "title":  "Hong Kong Insurance Authority plans tighter oversight of premium financing as risk concerns emerge",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "greater_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "greater_china",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Hong Kong Insurance Authority"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-fe55e6c7e380",
+                                        "title":  "IFSCA mandates cyber-security certification requirements across regulated entities in GIFT IFSC",
+                                        "publisher":  "International Financial Services Centres Authority",
+                                        "published_date":  "2026-10-27",
+                                        "grounded_note":  "IFSCA directed all regulated entities in India’s IFSC, including regulated insurance entities, to adopt structured, continuous and role-appropriate cyber-security training for governing boards, senior management and employees. The circular establishes Basic and Advanced NISM-IFSCA certification courses as a common knowledge benchmark, with examinations scheduled to go live on November 18 and December 30, 2026, respectively. The requirements build on IFSCA’s existing minimum cyber-security and cyber-resilience framework and apply in proportion to each entity’s operations, complexity and cyber-risk exposure.",
+                                        "query_ids":  [
+                                                          "regulatory-india-regional"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://ifsca.gov.in/CommonDirect/ViewFile?fileName=Circular_DCS_Mandating_IFSCA_NISM_Cyber_Security_Certification_F_20261027_0536.pdf\u0026id=850da50e42b9c192894a42a7d2a1cd1d",
+                                                                 "title":  "IFSCA mandates cyber-security certification requirements across regulated entities in GIFT IFSC",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "india",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "india",
+                                        "market":  "India",
+                                        "entities":  [
+                                                         "International Financial Services Centres Authority",
+                                                         "National Institute of Securities Markets",
+                                                         "GIFT IFSC"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-346a0739f5c8",
+                                        "title":  "Insurance Association of China advances sector standardization and approves anti-fraud data standard draft",
+                                        "publisher":  "Insurance Association of China",
+                                        "published_date":  "2026-10-28",
+                                        "grounded_note":  "The Insurance Association of China’s group-standards committee held a standing-committee meeting with representatives from 32 member organizations on October 28. The meeting reviewed proposed revisions to standardization-management arrangements and identified industry governance, service quality and coordination with international standards as near-term work areas. The committee approved the submitted draft of the group standard “Data Elements for Countering Insurance Fraud,” although the source does not state that the standard has entered into force.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-zh"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/10/28/art_22_109363.html",
+                                                                 "title":  "Insurance Association of China advances sector standardization and approves anti-fraud data standard draft",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "association",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "Insurance Association of China",
+                                                         "Insurance Association of China Group Standards Committee"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-526c4c13602c",
+                                        "title":  "HKMA sets out sustainable-finance direction focused on connecting capital with climate-resilient growth",
+                                        "publisher":  "Hong Kong Monetary Authority",
+                                        "published_date":  "2026-10-28",
+                                        "grounded_note":  "At One Earth Summit 2026, HKMA Deputy Chief Executive Arthur Yuen said climate change remained a defining policy priority and reaffirmed the authority’s commitment to the Sustainable Finance Action Agenda launched in 2024. He positioned Hong Kong as a connector between international capital and mitigation and adaptation needs, noting that required global financing substantially exceeds current flows. The statement was non-binding policy direction but is relevant to insurers as institutional investors and participants in Hong Kong’s green and sustainable finance market.",
+                                        "query_ids":  [
+                                                          "regulatory-hong-kong-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Traditional Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.hkma.gov.hk/eng/news-and-media/speeches/2026/10/20261028-1/",
+                                                                 "title":  "HKMA sets out sustainable-finance direction focused on connecting capital with climate-resilient growth",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "central_bank",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "central_bank",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Hong Kong Monetary Authority",
+                                                         "Arthur Yuen",
+                                                         "Hong Kong SAR Government",
+                                                         "One Earth Summit"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-a828298daf30",
+                                        "title":  "Ping An reports 8.3% operating-profit growth for the first nine months of 2026 and expands AI-enabled servicing",
+                                        "publisher":  "Ping An Group",
+                                        "published_date":  "2026-10-28",
+                                        "grounded_note":  "Ping An reported operating profit attributable to shareholders of RMB125.91 billion for the nine months ended September 30, up 8.3% year on year, while Life \u0026 Health operating profit rose 5.7% to RMB87.24 billion. Ping An P\u0026C premium income increased 3.5% to RMB265.22 billion and its combined ratio improved by 1.4 percentage points to 95.6%. The group said its Express Service supported AI-enabled inquiry, consultation and processing in 90% of business scenarios, while September average daily token consumption exceeded 330 billion.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+                                                                 "title":  "Ping An reports 8.3% operating-profit growth for the first nine months of 2026 and expands AI-enabled servicing",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "mainland_china",
+                                        "market":  "China",
+                                        "entities":  [
+                                                         "Ping An",
+                                                         "Ping An Insurance Group",
+                                                         "Ping An P\u0026C",
+                                                         "Ping An Bank"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-dcc1a5da43f7",
+                                        "title":  "Prudential plc convenes inaugural partnership summit focused on bancassurance, technology and cross-border customers",
+                                        "publisher":  "Prudential plc",
+                                        "published_date":  "2026-10-28",
+                                        "grounded_note":  "Prudential plc brought together more than 150 banking, fintech and company leaders at its inaugural Partnership Summit in Chengdu, China. Discussions addressed rising wealth, cross-border mobility and the convergence of data, artificial intelligence and human expertise in financial services. Prudential said its Asian bancassurance franchise comprises more than 180 banking partnerships and generated US$586 million of new-business profit in the first half of 2026, up 13% on a constant-exchange-rate basis.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.prudentialplc.com/en/newsroom/company-news/2026/Prudential-convenes-inaugural-Partnership-Summit--to-shape-the-next-era-of-customer-and-business-growth/",
+                                                                 "title":  "Prudential plc convenes inaugural partnership summit focused on bancassurance, technology and cross-border customers",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "asia",
+                                        "market":  "Asia",
+                                        "entities":  [
+                                                         "Prudential plc",
+                                                         "Prudential Corporation Asia"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "product_distribution",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "product_distribution",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-0b5baee8eaf9",
+                                        "title":  "Taiwan FSC promotes cyber-insurance uptake as cyber threats intensify",
+                                        "publisher":  "Financial Supervisory Commission, Taiwan",
+                                        "published_date":  "2026-10-29",
+                                        "grounded_note":  "The Financial Supervisory Commission encouraged businesses to assess cyber insurance as part of cyber-risk management and operational resilience. It identified available coverage for personal-data liabilities, losses and third-party liabilities arising from cyberattacks, ransomware or management errors, and losses caused by unlawful intrusion into information systems. Taiwan non-life insurers’ cyber-insurance premium income increased from NT$89.08 million in 2018 to NT$512 million in 2025 and reached NT$319 million in the first half of 2026, with semiconductor companies representing the largest reported segment.",
+                                        "query_ids":  [
+                                                          "regulatory-greater-china"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.fsc.gov.tw/ch/home.jsp/home.jsp?dataserno=202610290002\u0026dtable=News\u0026id=96\u0026mcustomize=news_view.jsp\u0026parentpath=0%2C2",
+                                                                 "title":  "Taiwan FSC promotes cyber-insurance uptake as cyber threats intensify",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "taiwan",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "taiwan",
+                                        "market":  "Taiwan",
+                                        "entities":  [
+                                                         "Financial Supervisory Commission, Taiwan",
+                                                         "Insurance Bureau, Financial Supervisory Commission",
+                                                         "Non-Life Insurance Association of the Republic of China"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-a7b4f757acd7",
+                                        "title":  "Taiwan FSC reinforces equal access to insurance for persons with disabilities",
+                                        "publisher":  "Financial Supervisory Commission, Taiwan",
+                                        "published_date":  "2026-10-29",
+                                        "grounded_note":  "The Financial Supervisory Commission reiterated that insurers must not treat applicants unfairly solely because they have a disability and must maintain underwriting assessment procedures that address their insurance needs. Insurers are expected to provide accessible websites, easy-to-read insurance materials and appropriately adapted frontline services, while insurers and industry associations must maintain channels for handling complaints about refusal to submit applications, discouragement from applying or disability-based rejection. The FSC said it will continue supervising implementation of these measures.",
+                                        "query_ids":  [
+                                                          "regulatory-greater-china"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.fsc.gov.tw/ch/home.jsp/home.jsp?dataserno=202610290001\u0026dtable=News\u0026id=96\u0026mcustomize=news_view.jsp\u0026parentpath=0%2C2",
+                                                                 "title":  "Taiwan FSC reinforces equal access to insurance for persons with disabilities",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "taiwan",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "taiwan",
+                                        "market":  "Taiwan",
+                                        "entities":  [
+                                                         "Financial Supervisory Commission, Taiwan",
+                                                         "Insurance Bureau, Financial Supervisory Commission",
+                                                         "Non-Life Insurance Association of the Republic of China",
+                                                         "Life Insurance Association of the Republic of China"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-ef0d25547f0c",
+                                        "title":  "AXA reports 5% revenue growth and maintains 2026 earnings outlook",
+                                        "publisher":  "AXA Group",
+                                        "published_date":  "2026-10-29",
+                                        "grounded_note":  "AXA reported gross written premiums and other revenues of €93.0 billion for the first nine months of 2026, up 5% on a comparable basis. Life \u0026 Health premiums rose 7% to €44.8 billion, Property \u0026 Casualty premiums increased 3% to €48.1 billion, and the estimated Solvency II ratio stood at 213% at September 30. AXA maintained its outlook for approximately €8.6 billion of underlying earnings and expects underlying earnings-per-share growth at the top of its 6%–8% plan range.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.axa.com/en/press/press-releases/9m26-activity-indicators",
+                                                                 "title":  "AXA reports 5% revenue growth and maintains 2026 earnings outlook",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "global",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "global",
+                                        "market":  "Global",
+                                        "entities":  [
+                                                         "AXA",
+                                                         "AXA Group"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-2c399661a701",
+                                        "title":  "AIA reports third-quarter 2026 new business results",
+                                        "publisher":  "Hong Kong Exchanges and Clearing Limited / AIA Group Limited",
+                                        "published_date":  "2026-10-30",
+                                        "grounded_note":  "AIA reported value of new business of US$1,415 million for the third quarter ended 30 September 2026, down 5% on a constant-exchange-rate basis against exceptionally high prior-year comparatives in Hong Kong and Mainland China. For the first nine months, VONB increased 5% to US$4,627 million, with growth across all reportable segments except Thailand; the Group said September VONB grew by more than 25% year on year and expected strong fourth-quarter momentum as comparative effects normalised. AIA also reiterated that it expected to exceed its 9% to 11% operating-profit-after-tax-per-share compound annual growth target for 2023–2026.",
+                                        "query_ids":  [
+                                                          "aia-business-publications-initiatives",
+                                                          "aia-corporate-markets"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000001.pdf",
+                                                                 "title":  "AIA reports third-quarter 2026 new business results",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "exchange",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "aia-primary",
+                                        "source_tier":  "primary",
+                                        "source_type":  "exchange",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Group-wide / AIA\u0027s Asian markets",
+                                        "entities":  [
+                                                         "AIA",
+                                                         "AIA Group Limited",
+                                                         "Hong Kong",
+                                                         "Mainland China",
+                                                         "Thailand",
+                                                         "Hong Kong Exchanges and Clearing Limited",
+                                                         "The Stock Exchange of Hong Kong Limited"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "aia_major_news",
+                                        "subject_type":  "aia",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-5c44a2c572f3",
+                                        "title":  "AIA third-quarter value of new business falls 5%, while September growth rebounds",
+                                        "publisher":  "Channel NewsAsia / Reuters",
+                                        "published_date":  "2026-10-30",
+                                        "grounded_note":  "AIA Group reported that third-quarter value of new business fell 5% year on year on a constant-exchange-rate basis, with the decline attributed principally to high prior-year comparison bases in Hong Kong and mainland China. Annualised new premiums declined 13%, while the value-of-new-business margin rose by 5.3 percentage points to 63.5%; Hong Kong and mainland China recorded declines of 3% and 33%, respectively, while Singapore, Malaysia and Thailand grew by 22%, 10% and 9%. AIA also reported that September value of new business increased by more than 25% and said it expected stronger fourth-quarter momentum as comparison effects normalised.",
+                                        "query_ids":  [
+                                                          "competitor-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.channelnewsasia.com/business/insurer-aia-groups-third-quarter-new-business-value-falls-5-6505096",
+                                                                 "title":  "AIA third-quarter value of new business falls 5%, while September growth rebounds",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?code=1299\u0026newsid=20261024629\u0026section=related",
+                                                                 "title":  "AIA third-quarter value of new business falls 5%, while September growth rebounds",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "AIA Group; Hong Kong; Mainland China; Singapore; Malaysia; Thailand",
+                                        "entities":  [
+                                                         "AIA",
+                                                         "AIA Group"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "aia_major_news",
+                                        "subject_type":  "aia",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-7a496cea5acc",
+                                        "title":  "AIA reports new business results for the third quarter of 2026",
+                                        "publisher":  "AIA Group Limited",
+                                        "published_date":  "2026-10-30",
+                                        "grounded_note":  "AIA reported value of new business of US$1.415 billion for the third quarter of 2026, down 5% year on year at constant exchange rates, while the VONB margin rose 5.3 percentage points to 63.5%. For the first nine months, VONB increased 5% to US$4.627 billion, with growth across all reportable segments except Thailand; third-quarter declines in Hong Kong and Mainland China were partly offset by 18% growth across the other reportable segments. Group VONB returned to year-on-year growth of more than 25% in September, and AIA reiterated that it expects to exceed its 9%–11% operating profit after tax per-share CAGR target for 2023–2026.",
+                                        "query_ids":  [
+                                                          "aia-corporate-markets"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.aia.com/en/media-centre/press-releases/2026/aia-group-press-release-20261030",
+                                                                 "title":  "AIA reports new business results for the third quarter of 2026",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000001.pdf",
+                                                                 "title":  "AIA reports new business results for the third quarter of 2026",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "exchange",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "aia-primary",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "asia",
+                                        "market":  "AIA Group / Asia",
+                                        "entities":  [
+                                                         "AIA",
+                                                         "AIA Group Limited",
+                                                         "AIA Hong Kong",
+                                                         "AIA China",
+                                                         "AIA Thailand"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "aia_major_news",
+                                        "subject_type":  "aia",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-a460f2f9feb3",
+                                        "title":  "Prudential plc issues US$850 million of subordinated notes due 2036",
+                                        "publisher":  "Prudential plc",
+                                        "published_date":  "2026-10-30",
+                                        "grounded_note":  "Prudential Funding (Asia) plc established final terms for US$850 million of 6.875% subordinated notes due in 2036, issued at 100% of principal and guaranteed by Prudential plc. The notes form Series 45 under the issuer\u0027s US$10 billion medium-term note programme. The final terms state that the securities are not intended for EEA or UK retail investors.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.prudentialplc.com/content/dam/prudential-plc/investor/credit-investors/PRUDENTIAL-FUNDING-ASIA-PLC-30-OCT-2026.pdf",
+                                                                 "title":  "Prudential plc issues US$850 million of subordinated notes due 2036",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "asia",
+                                        "market":  "Asia / International capital markets",
+                                        "entities":  [
+                                                         "Prudential plc",
+                                                         "Prudential Funding (Asia) plc"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b",
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-69caa37a9308",
+                                        "title":  "MAS Announces Measures to Support Insurers’ Investments in Infrastructure and Securitised Assets",
+                                        "publisher":  "Monetary Authority of Singapore",
+                                        "published_date":  "2026-11-02",
+                                        "grounded_note":  "MAS established a S$30 million Infrastructure Capability Development Grant for Insurers under the Financial Sector Development Fund, effective 2 November 2026. The grant can defray costs associated with building dedicated investment teams, strengthening staff skills, and engaging professional services for infrastructure investment activities in Singapore. MAS also opened consultation on differentiated capital treatment, including lower capital charges for qualifying infrastructure debt and for infrastructure investments with specified risk-mitigating features; these capital-framework changes are proposals rather than binding final requirements.",
+                                        "query_ids":  [
+                                                          "regulatory-singapore-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.mas.gov.sg/news/media-releases/2026/mas-announces-measures-to-support-insurers-investments-in-infrastructure-and-securitised-assets",
+                                                                 "title":  "MAS Announces Measures to Support Insurers’ Investments in Infrastructure and Securitised Assets",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "singapore",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "singapore",
+                                        "market":  "Singapore",
+                                        "entities":  [
+                                                         "Monetary Authority of Singapore",
+                                                         "Financial Sector Development Fund",
+                                                         "Growth Capital Workgroup"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "consultation",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T020954Z-c7962b"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-bf448a5f4931",
+                                        "title":  "Insurance in Asia — Architects of Resilience, Partners in Growth",
+                                        "publisher":  "Monetary Authority of Singapore",
+                                        "published_date":  "2026-11-02",
+                                        "grounded_note":  "Mr Chee Hong Tat, Singapore’s Minister for National Development and Deputy Chairman of MAS, set out insurance-sector priorities at the Singapore International Reinsurance Conference. He described insurers as both risk-management partners for major energy and digital infrastructure projects and long-term institutional investors capable of mobilising patient capital for Asia’s development needs. The address presented this as a policy direction for advancing resilience and growth rather than as a binding regulatory requirement.",
+                                        "query_ids":  [
+                                                          "regulatory-southeast-asia"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.mas.gov.sg/news/speeches/2026/insurance-in-asia-architects-of-resilience-partners-in-growth",
+                                                                 "title":  "Insurance in Asia — Architects of Resilience, Partners in Growth",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "singapore",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "singapore",
+                                        "market":  "Singapore",
+                                        "entities":  [
+                                                         "Monetary Authority of Singapore",
+                                                         "Chee Hong Tat",
+                                                         "Singapore International Reinsurance Conference"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-73685bfe818c",
+                                        "title":  "FWD Group reports strong new business profitability growth",
+                                        "publisher":  "FWD Group",
+                                        "published_date":  "2026-11-03",
+                                        "grounded_note":  "FWD Group published a new-business update titled “FWD Group reports strong new business profitability growth” on 3 November 2026. The company’s financial calendar identifies the event as its 3Q26 new-business update, covering its pan-Asian life and health insurance operations.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.fwd.com/en/newsroom/press-releases/",
+                                                                 "title":  "FWD Group reports strong new business profitability growth",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "listing_page"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.fwd.com/en/investors/financial-calendar/",
+                                                                 "title":  "FWD Group reports strong new business profitability growth",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "asia",
+                                        "market":  "Asia",
+                                        "entities":  [
+                                                         "FWD",
+                                                         "FWD Group"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261103T021926Z-363ced"
+                                                        ]
+                                    }
+                                ],
+    "events":  [
+                   {
+                       "title":  "AIA Q3 new-business value declines 5% as September rebounds",
+                       "published_date":  "2026-10-30",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-5c44a2c572f3",
+                                               "src-2c399661a701",
+                                               "src-7a496cea5acc"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T021926Z-363ced",
+                                           "poc-20261103T020954Z-c7962b"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.channelnewsasia.com/business/insurer-aia-groups-third-quarter-new-business-value-falls-5-6505096",
+                                                "title":  "AIA third-quarter value of new business falls 5%, while September growth rebounds",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?code=1299\u0026newsid=20261024629\u0026section=related",
+                                                "title":  "AIA third-quarter value of new business falls 5%, while September growth rebounds",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000001.pdf",
+                                                "title":  "AIA reports third-quarter 2026 new business results",
+                                                "configuration_id":  "aia-primary",
+                                                "source_tier":  "primary",
+                                                "source_type":  "exchange",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.aia.com/en/media-centre/press-releases/2026/aia-group-press-release-20261030",
+                                                "title":  "AIA reports new business results for the third quarter of 2026",
+                                                "configuration_id":  "aia-primary",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "MAS supports insurer infrastructure investment with grant and capital proposals",
+                       "published_date":  "2026-11-02",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-69caa37a9308"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.mas.gov.sg/news/media-releases/2026/mas-announces-measures-to-support-insurers-investments-in-infrastructure-and-securitised-assets",
+                                                "title":  "MAS Announces Measures to Support Insurers’ Investments in Infrastructure and Securitised Assets",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "singapore",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "MAS sets out insurance role in Asian infrastructure and investment",
+                       "published_date":  "2026-11-02",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-bf448a5f4931"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.mas.gov.sg/news/speeches/2026/insurance-in-asia-architects-of-resilience-partners-in-growth",
+                                                "title":  "Insurance in Asia — Architects of Resilience, Partners in Growth",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "singapore",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong Insurance Authority plans tighter premium-financing oversight",
+                       "published_date":  "2026-10-26",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-5872b101d32c"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.scmp.com/topics/hong-kong-insurance-authority",
+                                                "title":  "Hong Kong Insurance Authority plans tighter oversight of premium financing as risk concerns emerge",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "greater_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "IFSCA mandates cyber-security certification in GIFT IFSC",
+                       "published_date":  "2026-10-27",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-fe55e6c7e380"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://ifsca.gov.in/CommonDirect/ViewFile?fileName=Circular_DCS_Mandating_IFSCA_NISM_Cyber_Security_Certification_F_20261027_0536.pdf\u0026id=850da50e42b9c192894a42a7d2a1cd1d",
+                                                "title":  "IFSCA mandates cyber-security certification requirements across regulated entities in GIFT IFSC",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "india",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Ping An reports profit growth and broad AI deployment",
+                       "published_date":  "2026-10-28",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-a828298daf30"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+                                                "title":  "Ping An reports 8.3% operating-profit growth for the first nine months of 2026",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "AXA reports 5% revenue growth and maintains earnings outlook",
+                       "published_date":  "2026-10-29",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-ef0d25547f0c"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.axa.com/en/press/press-releases/9m26-activity-indicators",
+                                                "title":  "AXA reports 5% revenue growth and reaffirms 2026 earnings outlook",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "global",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Prudential expands focus on bancassurance and technology partnerships",
+                       "published_date":  "2026-10-28",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-dcc1a5da43f7"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.prudentialplc.com/en/newsroom/company-news/2026/Prudential-convenes-inaugural-Partnership-Summit--to-shape-the-next-era-of-customer-and-business-growth/",
+                                                "title":  "Prudential convenes inaugural partnership summit focused on bancassurance and technology-enabled growth",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Prudential sets terms for US$850 million subordinated notes",
+                       "published_date":  "2026-10-30",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-a460f2f9feb3"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.prudentialplc.com/content/dam/prudential-plc/investor/credit-investors/PRUDENTIAL-FUNDING-ASIA-PLC-30-OCT-2026.pdf",
+                                                "title":  "Prudential Funding (Asia) sets final terms for US$850 million subordinated notes",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "China insurance association approves draft anti-fraud data standard",
+                       "published_date":  "2026-10-28",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-346a0739f5c8"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.iachina.cn/art/2026/10/28/art_22_109363.html",
+                                                "title":  "Insurance Association of China committee approves draft anti-fraud data-element group standard",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "association",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Taiwan FSC reinforces disability access requirements for insurers",
+                       "published_date":  "2026-10-29",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-a7b4f757acd7"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.fsc.gov.tw/ch/home.jsp/home.jsp?dataserno=202610290001\u0026dtable=News\u0026id=96\u0026mcustomize=news_view.jsp\u0026parentpath=0%2C2",
+                                                "title":  "Taiwan FSC reinforces equal access to insurance for persons with disabilities",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "taiwan",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Taiwan FSC highlights rapid growth in cyber insurance",
+                       "published_date":  "2026-10-29",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-0b5baee8eaf9"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.fsc.gov.tw/ch/home.jsp/home.jsp?dataserno=202610290002\u0026dtable=News\u0026id=96\u0026mcustomize=news_view.jsp\u0026parentpath=0%2C2",
+                                                "title":  "Taiwan FSC promotes cyber-insurance uptake as cyber threats intensify",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "taiwan",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "HKMA reaffirms Hong Kong’s sustainable-finance direction",
+                       "published_date":  "2026-10-28",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-526c4c13602c"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.hkma.gov.hk/eng/news-and-media/speeches/2026/10/20261028-1/",
+                                                "title":  "HKMA sets out sustainable-finance direction focused on connecting capital with climate-resilient growth",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "central_bank",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Sun Life research finds Asian family-business succession gap",
+                       "published_date":  "2026-10-26",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-0d8408deb990"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.sunlife.com/en/newsroom/news-releases/announcement/two-thirds-of-family-businesses-in-asia-say-fair-inheritance-does-not-mean-equal-inheritance/124148/",
+                                                "title":  "Sunlife Asia research identifies succession-planning gap among Asian family businesses",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "FWD Group 3Q26 new-business update",
+                       "published_date":  "2026-11-03",
+                       "decision":  "not_selected",
+                       "reason":  "Neither successful summary selected the event. The retained evidence identifies the update only through a press-release listing page and financial calendar and does not supply substantive financial metrics.",
+                       "source_item_ids":  [
+                                               "src-73685bfe818c"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T021926Z-363ced"
+                                       ]
+                   },
+                   {
+                       "title":  "2026 Financial Street Forum insurance conference overview",
+                       "published_date":  "2026-10-26",
+                       "decision":  "not_selected",
+                       "reason":  "Neither successful summary selected the event. It is a conference overview whose substantive policy and industry developments are better represented by specific retained events.",
+                       "source_item_ids":  [
+                                               "src-2c105e0096ce"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261103T020954Z-c7962b",
+                                           "poc-20261103T021926Z-363ced"
+                                       ]
+                   }
+               ],
+    "disclaimer":  "This is an offline merge of two Bing-grounded runs whose summaries both completed successfully. Native source URLs were retained, but source content, publication dates and applicability were not independently verified."
+}
