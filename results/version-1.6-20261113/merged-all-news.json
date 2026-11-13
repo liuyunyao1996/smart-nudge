@@ -1,0 +1,1013 @@
+﻿{
+    "schema_version":  "merged-all-news-v1.0.0",
+    "merge_id":  "merged-poc-20261113T055411Z",
+    "status":  "partial",
+    "generated_at":  "2026-11-13T05:57:39.6765046+00:00",
+    "source_runs":  [
+                        "poc-20261113T053455Z-5bc4cd",
+                        "poc-20261113T054408Z-388d2c"
+                    ],
+    "search_window":  {
+                          "start_date":  "2026-10-30",
+                          "end_date":  "2026-11-13",
+                          "timezone":  "Asia/Hong_Kong"
+                      },
+    "window":  {
+                   "start_date":  "2026-11-09",
+                   "end_date":  "2026-11-13",
+                   "timezone":  "Asia/Hong_Kong"
+               },
+    "counts":  {
+                   "eligible_source_item_id_union":  14,
+                   "semantic_events":  12,
+                   "included_events":  10,
+                   "not_selected_events":  2
+               },
+    "eligible_source_records":  [
+                                    {
+                                        "source_item_id":  "src-678614954049",
+                                        "title":  "AIA Hong Kong and Macau launches FutureShield Cancer Drug Plan with cross-border coverage",
+                                        "publisher":  "AIA Hong Kong \u0026 Macau",
+                                        "published_date":  "2026-11-09",
+                                        "grounded_note":  "AIA Hong Kong \u0026 Macau launched FutureShield Cancer Drug Plan, a standalone medical protection policy reimbursing eligible covered cancer drugs and supportive medications used for medically necessary active or palliative treatment. Coverage applies when medication is prescribed and received in Hong Kong or Macau public hospitals or hospitals in Mainland China, including qualifying drugs approved after policy issuance. The renewable whole-life plan offers simplified underwriting without a medical examination, premiums starting from HK$1 per day and a Covered Cancer Limit of up to HK$5 million; specified limits reset every three consecutive years from diagnosis of the first covered cancer, subject to policy terms and lifetime limits.",
+                                        "query_ids":  [
+                                                          "aia-corporate-markets"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.aia.com.hk/en/about-aia/about-us/media-centre/press-releases/2026/aia-press-release-20261109",
+                                                                 "title":  "AIA Hong Kong and Macau launches FutureShield Cancer Drug Plan with cross-border coverage",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.aia.com.hk/content/dam/hk-wise/pdf/about-aia/about-us/media-centre/2026/aia-press-release-20261109-eng.pdf.coredownload.pdf",
+                                                                 "title":  "AIA Hong Kong and Macau launches FutureShield Cancer Drug Plan with cross-border coverage",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "aia-primary",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong and Macau, with Mainland China treatment access",
+                                        "entities":  [
+                                                         "AIA",
+                                                         "AIA Hong Kong \u0026 Macau",
+                                                         "AIA International Limited"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "product_distribution",
+                                        "subject_type":  "aia",
+                                        "content_type":  "product_distribution",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-cd3b71be3d16",
+                                        "title":  "AIA launches FutureShield Cancer Drug Plan in Hong Kong and Macau",
+                                        "publisher":  "AIA Hong Kong",
+                                        "published_date":  "2026-11-09",
+                                        "grounded_note":  "AIA Hong Kong and Macau launched FutureShield Cancer Drug Plan, which reimburses eligible covered cancer drugs and supportive medications used for medically necessary active or palliative treatment. Eligible medicines must be prescribed and received in a public hospital in Hong Kong or Macau or in a hospital in Mainland China, and the coverage can include drugs approved in the future. The plan offers simplified health-question underwriting without a medical examination, premiums advertised from HK$1 per day, and a covered-cancer limit of up to HK$5 million.",
+                                        "query_ids":  [
+                                                          "aia-corporate-markets"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.aia.com.hk/en/about-aia/about-us/media-centre/press-releases/2026/aia-press-release-20261109",
+                                                                 "title":  "AIA launches FutureShield Cancer Drug Plan in Hong Kong and Macau",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.aia.com.hk/en/products/health/futureshield-cancer-drug-plan",
+                                                                 "title":  "AIA launches FutureShield Cancer Drug Plan in Hong Kong and Macau",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "aia-primary",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong and Macau",
+                                        "entities":  [
+                                                         "AIA",
+                                                         "AIA Hong Kong",
+                                                         "AIA Macau"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "product_distribution",
+                                        "subject_type":  "aia",
+                                        "content_type":  "product_distribution",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-3cb25f3a758a",
+                                        "title":  "Hong Kong Insurance Authority consults on higher insurer annual-fee and policyholder levy caps",
+                                        "publisher":  "Asia Insurance Review",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "The Hong Kong Insurance Authority launched a public consultation on amendments to the Insurance (Authorisation and Annual Fees) Regulation and the Insurance (Levy) Order. The proposal would raise the cap on the variable annual fee paid by authorised long-term insurers from HK$7 million to HK$28 million and increase the applicable rate from 0.0039% to 0.0042% of insurance liabilities. It would also raise the premium-levy cap for long-term policyholders from HK$100 to either HK$500 or HK$1,000 while retaining the 0.1% levy rate; comments are due by December 3, 2026.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eDaily\u0026id=97514",
+                                                                 "title":  "Hong Kong Insurance Authority consults on higher insurer annual-fee and policyholder levy caps",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Hong Kong Insurance Authority"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "consultation",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-9e357718533a",
+                                        "title":  "Insurance industry publishes model commercial medical insurance clauses and the first recommended commercial health insurance drug list",
+                                        "publisher":  "Insurance Association of China",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "The Insurance Association of China issued model clauses for short-term general commercial medical insurance, long-term general commercial medical insurance and city-customized commercial medical insurance, together with the first recommended commercial health-insurance drug and medical-device list. The model clauses standardize 24 common definitions, insurance responsibilities, payment standards, renewal conditions, exclusions, claims materials and service timeframes; they are non-binding reference texts rather than mandatory rules. The recommended list contains 58 drugs and devices, including 32 products outside the basic medical-insurance catalogue, and must be covered when insurers choose to use either of the two general medical-insurance model clauses, although insurers may add further products according to customer needs and risk-management capacity.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-forums",
+                                                          "regulatory-china-policy-zh"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/11/10/art_22_109383.html",
+                                                                 "title":  "Insurance industry publishes model commercial medical insurance clauses and the first recommended commercial health insurance drug list",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/11/10/art_22_109384.html",
+                                                                 "title":  "Insurance industry publishes model commercial medical insurance clauses and the first recommended commercial health insurance drug list",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "association",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "Insurance Association of China",
+                                                         "China Association of Actuaries",
+                                                         "National Financial Regulatory Administration"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd",
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-bd66d62653d6",
+                                        "title":  "Insurance association reports sector results and publishes five reports on technology, green, inclusive, pension and digital insurance",
+                                        "publisher":  "Insurance Association of China",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "At its third regular 2026 press conference, the Insurance Association of China reported that sector gross written premiums reached RMB5.26 trillion in the first three quarters, up 0.9%, while claims and benefit payments rose 3.9% to RMB1.94 trillion; life and long-term health-insurance reserves exceeded RMB28 trillion. The association also released five industry reports covering technology, green, inclusive, pension and digital insurance. The pension report described a shift toward integrated financial protection, health management and elderly-care services, while the digital report identified AI risk classification, shared infrastructure and technology-security governance as continuing industry priorities; these were association research findings and stated priorities, not binding regulatory requirements.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/11/10/art_9997_109379.html",
+                                                                 "title":  "Insurance association reports sector results and publishes five reports on technology, green, inclusive, pension and digital insurance",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "association",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "Insurance Association of China"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "industry",
+                                        "content_type":  "research_thought_leadership",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-e076c38ea643",
+                                        "title":  "Sun Life brings Google Workspace with Gemini to advisors across Asia",
+                                        "publisher":  "Sun Life",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "Sun Life Asia announced a collaboration with Google to deploy Google Workspace with Gemini to its advisors across Asia. The initiative introduces generative-AI capabilities into advisor workflows and represents a regional operational and distribution-technology development rather than a single-market product launch.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.sunlife.com/en/newsroom/news-releases/",
+                                                                 "title":  "Sun Life brings Google Workspace with Gemini to advisors across Asia",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "asia",
+                                        "market":  "Asia",
+                                        "entities":  [
+                                                         "Sun Life Asia",
+                                                         "Sun Life",
+                                                         "Google"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "technology_operational_risk",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-fe4ae4e58ef7",
+                                        "title":  "Singapore Launches SPIRE Asia Programme to Strengthen Climate Resilience in Southeast Asia’s Agri-Food Sector",
+                                        "publisher":  "Monetary Authority of Singapore",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "Singapore launched the Scaling Projects and Investments for Resilience in Asia programme to turn Southeast Asian agri-food climate-adaptation needs into investible projects. Jointly developed by the National Climate Change Secretariat, MAS and Enterprise Singapore, it combines a regional data platform, a market-development facility for aggregating and preparing projects, and a blended-finance fund seeking to mobilise up to US$500 million. The programme creates a potential regional investment pipeline for institutional capital, but the announcement does not impose requirements on insurers or establish insurer-specific participation terms.",
+                                        "query_ids":  [
+                                                          "regulatory-singapore-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.mas.gov.sg/news/media-releases/2026/singapore-launches-spire-asia-programme",
+                                                                 "title":  "Singapore Launches SPIRE Asia Programme to Strengthen Climate Resilience in Southeast Asia’s Agri-Food Sector",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "singapore",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "singapore",
+                                        "market":  "Singapore",
+                                        "entities":  [
+                                                         "Monetary Authority of Singapore",
+                                                         "National Climate Change Secretariat",
+                                                         "Enterprise Singapore",
+                                                         "SPIRE Asia",
+                                                         "Grace Fu"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-145faf21e88e",
+                                        "title":  "Hong Kong regulators impose nine-month intermediary ban following joint enforcement action",
+                                        "publisher":  "Hong Kong Monetary Authority",
+                                        "published_date":  "2026-11-11",
+                                        "grounded_note":  "The Insurance Authority banned Lim Ka Kit, a former technical representative and insurance agent of an authorized institution, from acting as an insurance intermediary for nine months. The sanction resulted from a joint enforcement action by the Insurance Authority and Hong Kong Monetary Authority. The action concerns a named individual rather than a market-wide change in intermediary requirements.",
+                                        "query_ids":  [
+                                                          "regulatory-greater-china"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261111-3/",
+                                                                 "title":  "Hong Kong regulators impose nine-month intermediary ban following joint enforcement action",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "central_bank",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "central_bank",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Insurance Authority",
+                                                         "Hong Kong Monetary Authority",
+                                                         "Lim Ka Kit"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "enforcement",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "individual",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-061da3a8d186",
+                                        "title":  "IFSCA gives IFSC insurance intermediaries continued registration validity pending amended regulations",
+                                        "publisher":  "International Financial Services Centres Authority",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "IFSCA clarified how Certificate of Registration validity applies to IFSC Insurance Intermediary Offices following the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025. Until amended regulations are notified, IIIO registrations will have continued validity subject to compliance with applicable regulations and directions and payment of the annual fee; intermediaries whose three-year certificates are due for renewal must still apply, after which IFSCA may renew them on that continuing-validity basis. The circular took effect immediately on November 12, 2026.",
+                                        "query_ids":  [
+                                                          "regulatory-india-regional"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://ifsca.gov.in/CommonDirect/ViewFile?fileName=2026_11_12_IIIO_Circular___Validity_of_CoR_20261112_0615.pdf\u0026id=850da50e42b9c192894a42a7d2df2994",
+                                                                 "title":  "IFSCA gives IFSC insurance intermediaries continued registration validity pending amended regulations",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "india",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "india",
+                                        "market":  "India — GIFT IFSC",
+                                        "entities":  [
+                                                         "International Financial Services Centres Authority",
+                                                         "IFSC Insurance Intermediary Offices"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-ac72b73afa6b",
+                                        "title":  "Hong Kong Insurance Authority chief sets healthcare-financing, cross-border retirement and climate-insurance priorities",
+                                        "publisher":  "RTHK",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "Hong Kong Insurance Authority CEO Clement Cheung told the IAIS annual meeting that insurance funds about 16% of Hong Kong healthcare expenditure while government subsidies account for 51%, and that only around 20% of residents aged 65 or above have insurance protection. Citing annual medical inflation of about 10%, he said the present level of public support would be difficult to sustain and described a regulatory approach moving from regulation alone toward collaboration. Priorities discussed included enabling annuity arrangements for Hong Kong residents retiring in Mainland China—requiring interoperable benefit payments, medical records and cross-border non-emergency ambulance services—and an initial climate-modelling project intended to support affordable, understandable parametric products with lower basis risk.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://news.rthk.hk/rthk/ch/component/k2/1877516-20261112.htm",
+                                                                 "title":  "Hong Kong Insurance Authority chief sets healthcare-financing, cross-border retirement and climate-insurance priorities",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "public_media",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "public_media",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong / Mainland China",
+                                        "entities":  [
+                                                         "Hong Kong Insurance Authority",
+                                                         "Clement Cheung",
+                                                         "International Association of Insurance Supervisors"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd",
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-c42b6d0e803e",
+                                        "title":  "Ping An named Official Sponsor of APEC 2026 and provides dedicated insurance program",
+                                        "publisher":  "Ping An Insurance Group",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "Ping An was named an Official Sponsor of APEC 2026 and committed approximately US$60 million, or more than RMB400 million, of insurance protection for meetings in Shenzhen. Its dedicated program covers personal accident, public liability and property risks, supplemented by on-site risk management, emergency medical support, bilingual assistance and expedited claims services. Ping An also said it would provide payment, healthcare and travel-support services for international visitors and deploy dedicated teams at key venues.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://group.pingan.com/media/news/2026/pingan-named-official-sponsor-of-APEC-2026.html",
+                                                                 "title":  "Ping An named Official Sponsor of APEC 2026 and provides dedicated insurance program",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "mainland_china",
+                                        "market":  "China; Asia-Pacific",
+                                        "entities":  [
+                                                         "Ping An Insurance Group",
+                                                         "Ping An P\u0026C",
+                                                         "Ping An Bank",
+                                                         "APEC"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "campaign_initiative",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-f8dd05fe286c",
+                                        "title":  "IFSCA clarifies continued validity of registrations for IFSC insurance intermediaries",
+                                        "publisher":  "International Financial Services Centres Authority (IFSCA)",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "IFSCA clarified how certificates of registration for International Financial Services Centre Insurance Intermediary Offices will operate pending amendment of the 2021 intermediary regulations. New certificates will have continued validity, rather than the previous three-year validity, subject to regulatory compliance and payment of annual fees; intermediaries whose certificates are currently due for renewal must still apply, after which IFSCA may renew them with continued validity. The circular implements changes arising from the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 and took effect immediately on November 12, 2026.",
+                                        "query_ids":  [
+                                                          "regulatory-india-regional"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://ifsca.gov.in/CommonDirect/DownloadFile?fileName=2026_11_12_IIIO_Circular___Validity_of_CoR_20261112_0615.pdf\u0026id=850da50e42b9c192894a42a7d2df2994",
+                                                                 "title":  "IFSCA clarifies continued validity of registrations for IFSC insurance intermediaries",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "india",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "india",
+                                        "market":  "India",
+                                        "entities":  [
+                                                         "International Financial Services Centres Authority",
+                                                         "International Financial Services Centre Insurance Intermediary Offices"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-10cb0fa11437",
+                                        "title":  "Kyobo Life eyes majority stake in AXA Korea joint venture for US$75 million",
+                                        "publisher":  "InsuranceAsia News",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "Kyobo Life Insurance is reportedly in talks with AXA Group to acquire a 51% stake in AXA General Insurance Korea for approximately KRW100 billion (US$75 million). The proposed joint venture would return majority control of the South Korean general insurer to Kyobo after nearly two decades; the report describes negotiations rather than a completed transaction.",
+                                        "query_ids":  [
+                                                          "competitor-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://insuranceasianews.com/kyobo-life-eyes-majority-stake-in-axa-korea-jv-for-us75m-report/",
+                                                                 "title":  "Kyobo Life eyes majority stake in AXA Korea joint venture for US$75 million",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "unknown"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "South Korea",
+                                        "entities":  [
+                                                         "AXA Group",
+                                                         "AXA General Insurance Korea",
+                                                         "Kyobo Life Insurance"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "competitor_market_move",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "unknown",
+                                        "source_quality_note":  "URL shape does not establish whether the citation is article-specific.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-b94cb45658a7",
+                                        "title":  "Insurance Association of China opens public comment on review conclusions for 64 group standards",
+                                        "publisher":  "Insurance Association of China",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "The Insurance Association of China published proposed review conclusions covering 64 group standards that had been in force for at least three years. Following self-assessment, industry consultation and review by its group-standards committee, the association proposed retaining 41 standards, revising 14 and abolishing nine. The conclusions remain under public consultation through November 26, 2026, with the affected standards identified in an attached summary table.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-zh"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/11/13/art_81_109401.html",
+                                                                 "title":  "Insurance Association of China opens public comment on review conclusions for 64 group standards",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "association",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "Insurance Association of China",
+                                                         "Insurance Association of China Group Standards Committee"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "consultation",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261113T053455Z-5bc4cd",
+                                                            "poc-20261113T054408Z-388d2c"
+                                                        ]
+                                    }
+                                ],
+    "events":  [
+                   {
+                       "title":  "China issues model medical-insurance clauses and recommended drug list",
+                       "published_date":  "2026-11-10",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-9e357718533a"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd",
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.iachina.cn/art/2026/11/10/art_22_109383.html",
+                                                "title":  "Insurance industry publishes model commercial medical insurance clauses and the first recommended commercial health insurance drug list",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "association",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.iachina.cn/art/2026/11/10/art_22_109384.html",
+                                                "title":  "Insurance industry publishes model commercial medical insurance clauses and the first recommended commercial health insurance drug list",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "association",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong proposes higher insurer fee and policyholder levy caps",
+                       "published_date":  "2026-11-10",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-3cb25f3a758a"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eDaily\u0026id=97514",
+                                                "title":  "Hong Kong Insurance Authority consults on higher insurer annual-fee and policyholder levy caps",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Sun Life deploys Google Gemini tools to advisors across Asia",
+                       "published_date":  "2026-11-10",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-e076c38ea643"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.sunlife.com/en/newsroom/news-releases/",
+                                                "title":  "Sun Life brings Google Workspace with Gemini to advisors across Asia",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "AIA launches cross-border FutureShield Cancer Drug Plan",
+                       "published_date":  "2026-11-09",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-678614954049",
+                                               "src-cd3b71be3d16"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd",
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.aia.com.hk/en/about-aia/about-us/media-centre/press-releases/2026/aia-press-release-20261109",
+                                                "title":  "AIA Hong Kong and Macau launches FutureShield Cancer Drug Plan with cross-border coverage",
+                                                "configuration_id":  "aia-primary",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.aia.com.hk/content/dam/hk-wise/pdf/about-aia/about-us/media-centre/2026/aia-press-release-20261109-eng.pdf.coredownload.pdf",
+                                                "title":  "AIA Hong Kong and Macau launches FutureShield Cancer Drug Plan with cross-border coverage",
+                                                "configuration_id":  "aia-primary",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.aia.com.hk/en/products/health/futureshield-cancer-drug-plan",
+                                                "title":  "AIA launches FutureShield Cancer Drug Plan in Hong Kong and Macau",
+                                                "configuration_id":  "aia-primary",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong regulator sets out healthcare and climate-insurance priorities",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-ac72b73afa6b"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd",
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://news.rthk.hk/rthk/ch/component/k2/1877516-20261112.htm",
+                                                "title":  "Hong Kong Insurance Authority outlines healthcare-financing, cross-border retirement and climate-insurance priorities",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "public_media",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "China insurance premiums reach RMB5.26 trillion in first nine months",
+                       "published_date":  "2026-11-10",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-bd66d62653d6"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.iachina.cn/art/2026/11/10/art_9997_109379.html",
+                                                "title":  "Insurance association reports sector results and publishes five reports on technology, green, inclusive, pension and digital insurance",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "association",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "IFSCA moves IFSC intermediary registrations to continuing validity",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-f8dd05fe286c",
+                                               "src-061da3a8d186"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T054408Z-388d2c",
+                                           "poc-20261113T053455Z-5bc4cd"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://ifsca.gov.in/CommonDirect/DownloadFile?fileName=2026_11_12_IIIO_Circular___Validity_of_CoR_20261112_0615.pdf\u0026id=850da50e42b9c192894a42a7d2df2994",
+                                                "title":  "IFSCA clarifies continued validity of registrations for IFSC insurance intermediaries",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "india",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://ifsca.gov.in/CommonDirect/ViewFile?fileName=2026_11_12_IIIO_Circular___Validity_of_CoR_20261112_0615.pdf\u0026id=850da50e42b9c192894a42a7d2df2994",
+                                                "title":  "IFSCA gives IFSC insurance intermediaries continued registration validity pending amended regulations",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "india",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "China consults on review of 64 insurance group standards",
+                       "published_date":  "2026-11-13",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-b94cb45658a7"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd",
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.iachina.cn/art/2026/11/13/art_81_109401.html",
+                                                "title":  "China Insurance Association opens consultation on review conclusions for 64 group standards",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "association",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Kyobo reportedly seeks majority control of AXA Korea insurer",
+                       "published_date":  "2026-11-13",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-10cb0fa11437"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://insuranceasianews.com/kyobo-life-eyes-majority-stake-in-axa-korea-jv-for-us75m-report/",
+                                                "title":  "Kyobo Life eyes majority stake in AXA Korea joint venture for US$75 million",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "unknown"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Ping An provides integrated insurance programme for APEC 2026",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "low",
+                       "source_item_ids":  [
+                                               "src-c42b6d0e803e"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T054408Z-388d2c"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://group.pingan.com/media/news/2026/pingan-named-official-sponsor-of-APEC-2026.html",
+                                                "title":  "Ping An named Official Sponsor of APEC 2026 and provides dedicated insurance program",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong regulators impose nine-month intermediary ban",
+                       "published_date":  "2026-11-11",
+                       "decision":  "low_not_supplemented",
+                       "reason":  "The sanction concerns one named individual and does not establish a market-wide change. Only one Low supplement was required after retaining all High and Medium events.",
+                       "source_item_ids":  [
+                                               "src-145faf21e88e"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T053455Z-5bc4cd"
+                                       ]
+                   },
+                   {
+                       "title":  "Singapore launches regional climate-resilience investment platform",
+                       "published_date":  "2026-11-10",
+                       "decision":  "low_not_supplemented",
+                       "reason":  "The platform may create an investment pipeline, but the retained note does not establish insurer-specific participation terms. Only one Low supplement was required.",
+                       "source_item_ids":  [
+                                               "src-fe4ae4e58ef7"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261113T054408Z-388d2c"
+                                       ]
+                   }
+               ],
+    "disclaimer":  "This is an offline merge of two Bing-grounded runs whose summaries both completed successfully. Native source URLs were retained, but source content, publication dates and applicability were not independently verified."
+}
