@@ -1,0 +1,1412 @@
+﻿{
+    "schema_version":  "merged-all-news-v1.0.0",
+    "merge_id":  "merged-poc-20261116T061202Z",
+    "status":  "partial",
+    "generated_at":  "2026-11-16T06:12:03.1974801+00:00",
+    "source_runs":  [
+                        "poc-20261116T053701Z-6bafca",
+                        "poc-20261116T054708Z-81406e"
+                    ],
+    "search_window":  {
+                          "start_date":  "2026-11-02",
+                          "end_date":  "2026-11-16",
+                          "timezone":  "Asia/Hong_Kong"
+                      },
+    "window":  {
+                   "start_date":  "2026-11-10",
+                   "end_date":  "2026-11-16",
+                   "timezone":  "Asia/Hong_Kong"
+               },
+    "counts":  {
+                   "eligible_source_item_id_union":  20,
+                   "semantic_events":  15,
+                   "included_events":  11,
+                   "not_selected_events":  4
+               },
+    "eligible_source_records":  [
+                                    {
+                                        "source_item_id":  "src-83cdd9b381bd",
+                                        "title":  "2026 National Drug Reimbursement List and Commercial Health Insurance Innovative Drug List Issued",
+                                        "publisher":  "National Healthcare Security Administration",
+                                        "published_date":  "2026-11-14",
+                                        "grounded_note":  "The National Healthcare Security Administration and the Ministry of Human Resources and Social Security issued the 2026 national basic medical, maternity and work-injury insurance drug list together with the 2026 Commercial Health Insurance Innovative Drug List. The basic list added 107 medicines and removed 34, producing a net increase of 78 entries to 3,331 medicines; the commercial-insurance list added 12 medicines and now contains 28. A linkage mechanism transferred two medicines from the 2025 commercial-insurance list into the basic list, and both updated lists are scheduled to take effect on January 1, 2027.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-zh"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_53_23387.html",
+                                                                 "title":  "2026 National Drug Reimbursement List and Commercial Health Insurance Innovative Drug List Issued",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "government",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "government",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "National Healthcare Security Administration",
+                                                         "Ministry of Human Resources and Social Security"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "final_rule",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-553a68b64fd0",
+                                        "title":  "Healthcare-security regulator sets out priorities for innovation funding and commercial medical insurance integration",
+                                        "publisher":  "National Healthcare Security Administration of China",
+                                        "published_date":  "2026-11-14",
+                                        "grounded_note":  "National Healthcare Security Administration Director Zhang Ke outlined six policy priorities at the 2026 High-Quality Innovative Drug Development Conference in Suzhou. The stated priorities included greater purchasing support for innovative medicines, lifecycle value assessment, payment-policy adjustments, healthcare-data infrastructure and broader payment channels. He said the administration would support qualifying commercial medical insurance products through data sharing and synchronized settlement and clearing, while enabling cross-provincial use of employee medical-insurance personal accounts for compliant medicines, devices and services; these statements describe policy direction rather than a newly issued binding rule.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23389.html",
+                                                                 "title":  "Healthcare-security regulator sets out priorities for innovation funding and commercial medical insurance integration",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "government",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "government",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "National Healthcare Security Administration",
+                                                         "Zhang Ke"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-31254896e88e",
+                                        "title":  "2026 national reimbursement and commercial health insurance innovative-drug lists issued for implementation from January 2027",
+                                        "publisher":  "National Healthcare Security Administration",
+                                        "published_date":  "2026-11-14",
+                                        "grounded_note":  "The National Healthcare Security Administration and the Ministry of Human Resources and Social Security issued the 2026 national basic medical insurance drug catalogue and the commercial health insurance innovative-drug catalogue. The basic catalogue added 107 drugs and removed 34, while the commercial insurance catalogue added 12 drugs and now contains 28; a linkage mechanism also moved two products from the 2025 commercial insurance catalogue into the basic catalogue. The new catalogues take effect on January 1, 2027, with local healthcare-security authorities responsible for implementation and support for hospital availability and patient settlement.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-forums",
+                                                          "regulatory-china-policy-zh",
+                                                          "regulatory-greater-china"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese",
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23385.html",
+                                                                 "title":  "2026 national reimbursement and commercial health insurance innovative-drug lists issued for implementation from January 2027",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "government",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_53_23387.html",
+                                                                 "title":  "China issues 2026 basic medical insurance and commercial health insurance innovative-drug catalogues",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "government",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "government",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "National Healthcare Security Administration",
+                                                         "Ministry of Human Resources and Social Security"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "final_rule",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-e9f02392c2e2",
+                                        "title":  "NFRA plans systemic revision of insurance leadership qualification rules",
+                                        "publisher":  "Asia Insurance Review",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "China\u0027s National Financial Regulatory Administration is planning a systemic overhaul of qualification rules for insurance-company directors, supervisors and senior management. The existing framework has been in force for more than five years, and the proposed revision concerns governance and fitness requirements for senior insurance personnel. The development was reported as a planned regulatory revision, not as a final or effective rule.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eCin\u0026id=97568",
+                                                                 "title":  "NFRA plans systemic revision of insurance leadership qualification rules",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "Mainland China",
+                                        "entities":  [
+                                                         "National Financial Regulatory Administration"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "consultation",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-d6e20bdb2ac8",
+                                        "title":  "Insurance Association of China issues model clauses for commercial medical insurance",
+                                        "publisher":  "Asia Insurance Review",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "The Insurance Association of China introduced three sets of model clauses for commercial medical insurance. The clauses establish industry standards covering insured benefits, claim-payment criteria, renewal conditions, exclusions and consumer-rights protections. This is an industry self-regulatory product-standardisation development affecting commercial medical insurance rather than a government final rule.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eCin\u0026id=97566",
+                                                                 "title":  "Insurance Association of China issues model clauses for commercial medical insurance",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "Mainland China",
+                                        "entities":  [
+                                                         "Insurance Association of China"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-c5bf4ecf7fa9",
+                                        "title":  "Chinese insurance organisations launch linked initiatives to standardise commercial health insurance",
+                                        "publisher":  "Asia Insurance Review",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "Three major Chinese insurance-industry organisations announced separate but linked initiatives intended to create a more consistent baseline for commercial health insurance. The package covered standard policy terms, pharmaceutical coverage costing and health-insurance data standards, indicating coordinated industry work across product wording, pricing inputs and information infrastructure. The available report characterises these as standardisation initiatives rather than statutory rules.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eCin\u0026id=97564",
+                                                                 "title":  "Chinese insurance organisations launch linked initiatives to standardise commercial health insurance",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "Mainland China",
+                                        "entities":  [
+                                                         "Insurance Association of China",
+                                                         "China Association of Actuaries",
+                                                         "China Banking and Insurance Information Technology Management Co"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-8a915eaea0ee",
+                                        "title":  "Mainland China regulator strengthens expense-allocation controls for property insurers",
+                                        "publisher":  "National Financial Regulatory Administration",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "The National Financial Regulatory Administration published a notice requiring property insurers to establish internal expense-allocation rules based on the business activity generating the expense and the principle that the beneficiary bears the cost. Allocation methods and core indicators must remain stable; material changes affecting provincial branches require internal approval, impact assessment and timely reporting to regulators. Insurers must embed allocation methods in finance, actuarial and core business systems, while regulators may impose measures or administrative penalties for practices such as fabricated expenses, delayed booking or ineffective controls used to circumvent filed product rates.",
+                                        "query_ids":  [
+                                                          "regulatory-greater-china"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=1279049\u0026generaltype=1\u0026itemId=861",
+                                                                 "title":  "Mainland China regulator strengthens expense-allocation controls for property insurers",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "mainland_china",
+                                        "market":  "Mainland China",
+                                        "entities":  [
+                                                         "National Financial Regulatory Administration",
+                                                         "Property insurance companies",
+                                                         "Insurance Association of China",
+                                                         "China Association of Actuaries"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "final_rule",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-5499fd679a2f",
+                                        "title":  "Asian Insurance Forum sets out resilience and risk-prevention priorities for the insurance sector",
+                                        "publisher":  "Insurance Authority, Hong Kong",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "At the ninth Asian Insurance Forum, Insurance Authority Chairman Stephen Yiu said insurers should evolve from supporting claims recovery toward enabling risk prevention and adaptation. He identified asset-liability management, climate capabilities, digital infrastructure and underwriting discipline as important components of sector resilience. Financial Secretary Paul Chan described policy measures intended to reinforce Hong Kong\u0027s international risk-management-centre role and called for closer regulator-industry cooperation to narrow protection gaps, while China\u0027s National Financial Regulatory Administration stated continued support for greater insurance connectivity in the Guangdong-Hong Kong-Macao Greater Bay Area.",
+                                        "query_ids":  [
+                                                          "regulatory-hong-kong-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Traditional Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.ia.org.hk/tc/infocenter/press_releases/20261113.html",
+                                                                 "title":  "Asian Insurance Forum sets out resilience and risk-prevention priorities for the insurance sector",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Insurance Authority, Hong Kong",
+                                                         "Stephen Yiu",
+                                                         "Hong Kong Special Administrative Region Government",
+                                                         "Paul Chan",
+                                                         "National Financial Regulatory Administration",
+                                                         "Cong Lin"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-286f166e988e",
+                                        "title":  "NFRA strengthens property insurers’ expense-allocation governance and system controls",
+                                        "publisher":  "National Financial Regulatory Administration",
+                                        "published_date":  "2026-11-13",
+                                        "grounded_note":  "The National Financial Regulatory Administration instructed property insurers to adopt internal expense-allocation rules based on business activities and the principle that costs should be borne by the beneficiaries. Companies must maintain stable allocation methods, make management responsible for accuracy, retain auditable internal-control records and embed automated collection, allocation and reconciliation processes in finance, actuarial and core business systems. Regulators may take supervisory or administrative action against practices such as fictitious expenses, delayed booking, circumvention of filed product rates or deficient controls; industry bodies are assigned supporting self-regulatory, actuarial-guidance and data-governance roles.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-zh",
+                                                          "regulatory-china-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1279049\u0026itemId=928",
+                                                                 "title":  "NFRA strengthens property insurers’ expense-allocation governance and system controls",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "National Financial Regulatory Administration",
+                                                         "Insurance Association of China",
+                                                         "China Association of Actuaries",
+                                                         "China Banking and Insurance Information Technology Management Co."
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-f8dd05fe286c",
+                                        "title":  "IFSCA clarifies continued validity of IFSC insurance intermediary registrations following insurance-law amendments",
+                                        "publisher":  "International Financial Services Centres Authority (IFSCA)",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "IFSCA issued an immediately effective circular aligning the registration treatment of IFSC Insurance Intermediary Offices with the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025. Certificates of Registration will now have continued validity, rather than the previous three-year term, subject to compliance with applicable requirements and payment of the annual fee. Intermediaries whose certificates are due for renewal must still apply when due; IFSCA may renew them with continued validity while amendments to the Insurance Intermediary Regulations, 2021 are pending.",
+                                        "query_ids":  [
+                                                          "regulatory-india-regional"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://ifsca.gov.in/CommonDirect/DownloadFile?fileName=2026_11_12_IIIO_Circular___Validity_of_CoR_20261112_0615.pdf\u0026id=850da50e42b9c192894a42a7d2df2994",
+                                                                 "title":  "IFSCA clarifies continued validity of IFSC insurance intermediary registrations following insurance-law amendments",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "india",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "india",
+                                        "market":  "India — Gujarat International Finance Tec-City IFSC",
+                                        "entities":  [
+                                                         "International Financial Services Centres Authority",
+                                                         "IFSC Insurance Intermediary Offices"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-f29630b6a75b",
+                                        "title":  "Hong Kong sets insurance-talent, captive-insurance and insurance-linked securities priorities",
+                                        "publisher":  "RTHK",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "Secretary for Financial Services and the Treasury Christopher Hui told the IAIS annual conference that Hong Kong would expand its insurance talent pool, attract more professional captive insurers and develop its insurance-linked securities market. More than 22,000 practitioners have participated in the government\u0027s insurance talent-training scheme, while over 100 applications under the specialist-insurance and actuary categories of the Talent List have been approved. Hui said the Insurance-linked Securities Grant Scheme had been extended through 2028 to encourage market participation and the development of risk-transfer solutions involving insurers, investors and service providers.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://news.rthk.hk/rthk/ch/component/k2/1877498-20261112.htm",
+                                                                 "title":  "Hong Kong sets insurance-talent, captive-insurance and insurance-linked securities priorities",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "public_media",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "public_media",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Financial Services and the Treasury Bureau",
+                                                         "Christopher Hui",
+                                                         "International Association of Insurance Supervisors"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-c42b6d0e803e",
+                                        "title":  "Ping An named official sponsor of APEC 2026 and provides dedicated insurance programme",
+                                        "publisher":  "Ping An Group",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "Ping An was named an official sponsor of APEC 2026 and said it would provide approximately US$60 million, or more than RMB400 million, of insurance protection for meetings in Shenzhen. Ping An P\u0026C\u0027s programme covers personal accident, public liability and property risks, supplemented by on-site risk management, emergency medical support, bilingual assistance and expedited claims services. The group also planned enhanced payment, healthcare and travel services for international visitors.",
+                                        "query_ids":  [
+                                                          "competitor-official-material-moves"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://group.pingan.com/media/news/2026/pingan-named-official-sponsor-of-APEC-2026.html",
+                                                                 "title":  "Ping An named official sponsor of APEC 2026 and provides dedicated insurance programme",
+                                                                 "configuration_id":  "corporate-exchange",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "corporate-exchange",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "mainland_china",
+                                        "market":  "Chinese Mainland and regional Asia-Pacific",
+                                        "entities":  [
+                                                         "Ping An",
+                                                         "Ping An Property \u0026 Casualty Insurance Company",
+                                                         "APEC"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "product_distribution",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "product_distribution",
+                                        "event_scope":  "group_regional",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-ac72b73afa6b",
+                                        "title":  "Hong Kong Insurance Authority outlines healthcare-financing, cross-border retirement and climate-insurance priorities",
+                                        "publisher":  "RTHK",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "Insurance Authority Chief Executive Clement Cheung told the IAIS annual conference that insurance funds about 16% of Hong Kong healthcare expenditure, while government subsidies cover 51%, and only around 20% of residents aged 65 or above have insurance protection. He said the regulator is shifting from regulation alone toward collaboration and supports annuity arrangements enabling Hong Kong residents to retire in Mainland China, which would require interoperable welfare payments and medical records as well as cross-border non-emergency ambulance arrangements. He also said the authority had begun a first-stage climate-modelling project with academia to improve data quality and support affordable, understandable parametric products with lower basis risk.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://news.rthk.hk/rthk/ch/component/k2/1877516-20261112.htm",
+                                                                 "title":  "Hong Kong Insurance Authority outlines healthcare-financing, cross-border retirement and climate-insurance priorities",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "public_media",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "public_media",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong and Mainland China",
+                                        "entities":  [
+                                                         "Hong Kong Insurance Authority",
+                                                         "Clement Cheung",
+                                                         "International Association of Insurance Supervisors"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-a96fbe8bd048",
+                                        "title":  "NZ Police Association Group Insurance scheme transformation reaches final milestone",
+                                        "publisher":  "AIA New Zealand",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "AIA New Zealand and the New Zealand Police Association completed a two-year transformation of the association\u0027s group insurance scheme, which supports approximately 15,000 members. The final milestone introduced digital enrolment using Intelligent Life technology and automated underwriting rules, enabling straight-through processing for eligible applications, faster policy issuance, improved data quality and reduced manual administration. AIA said the programme also streamlined underwriting workflows and strengthened the scheme\u0027s capacity to meet evolving regulatory requirements and customer expectations.",
+                                        "query_ids":  [
+                                                          "aia-business-publications-initiatives"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.aia.co.nz/en/about-aia/media-centre/press-releases/2026/nz-police-association-group-insurance-scheme-transformation-reaches-final-milestone.html",
+                                                                 "title":  "NZ Police Association Group Insurance scheme transformation reaches final milestone",
+                                                                 "configuration_id":  "aia-primary",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "company",
+                                                                 "market":  "new_zealand",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "aia-primary",
+                                        "source_tier":  "primary",
+                                        "source_type":  "company",
+                                        "source_market":  "new_zealand",
+                                        "market":  "New Zealand",
+                                        "entities":  [
+                                                         "AIA",
+                                                         "AIA New Zealand",
+                                                         "New Zealand Police Association",
+                                                         "Intelligent Life"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "technology_operational_risk",
+                                        "subject_type":  "aia",
+                                        "content_type":  "corporate",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-a1016dc4d4c0",
+                                        "title":  "Hong Kong hosts the 2026 IAIS Annual Conference focused on interconnected insurance risks",
+                                        "publisher":  "Insurance Authority, Hong Kong",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "The Insurance Authority hosted the 2026 International Association of Insurance Supervisors Annual Conference in Hong Kong, attended by more than 600 regulators and industry specialists; preceding IAIS meetings involved about 200 representatives of members from 120 jurisdictions. Financial Services and the Treasury Secretary Christopher Hui set out Hong Kong\u0027s strategic positioning as an international risk-management centre, while IAIS Executive Committee Chair Toshiyuki Miyoshi emphasized effective supervision, policyholder outcomes and international regulatory cooperation. The non-binding conference agenda addressed major insurance risks and trends, the transformative impact of artificial intelligence, and insurance\u0027s role in strengthening resilience as natural-catastrophe protection gaps widen.",
+                                        "query_ids":  [
+                                                          "regulatory-hong-kong-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "Traditional Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.ia.org.hk/tc/infocenter/press_releases/20261112.html",
+                                                                 "title":  "Hong Kong hosts the 2026 IAIS Annual Conference focused on interconnected insurance risks",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "hong_kong",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "hong_kong",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "Insurance Authority, Hong Kong",
+                                                         "International Association of Insurance Supervisors",
+                                                         "Financial Services and the Treasury Bureau",
+                                                         "Christopher Hui",
+                                                         "Toshiyuki Miyoshi"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-94fcfbcf580a",
+                                        "title":  "FWD issues record US$318 million life insurance policy",
+                                        "publisher":  "Asia Insurance Review",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "FWD Private (Bermuda) announced that a US$318 million policy received certification dated 9 November 2026 as the world\u0027s most valuable life insurance policy. The individually tailored policy supports wealth preservation and intergenerational legacy planning for an individual customer. FWD said execution involved its distribution, case-management, product, underwriting and corporate-governance teams as well as a broker adviser, private bank and reinsurance partners.",
+                                        "query_ids":  [
+                                                          "competitor-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eDaily\u0026id=97537",
+                                                                 "title":  "FWD issues record US$318 million life insurance policy",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "media",
+                                                                 "market":  "asia",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "media",
+                                        "source_market":  "asia",
+                                        "market":  "Hong Kong",
+                                        "entities":  [
+                                                         "FWD",
+                                                         "FWD Private (Bermuda)",
+                                                         "Charles Monat Associates"
+                                                     ],
+                                        "topic":  "external_environment",
+                                        "signal_type":  "product_distribution",
+                                        "subject_type":  "competitor",
+                                        "content_type":  "product_distribution",
+                                        "event_scope":  "firm_specific",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-16751df4c2f4",
+                                        "title":  "IAIS annual conference in Hong Kong examines AI-related transformation and emerging supervisory risks",
+                                        "publisher":  "Xinhua News Agency",
+                                        "published_date":  "2026-11-12",
+                                        "grounded_note":  "More than 600 insurance regulators and industry specialists convened in Hong Kong for the International Association of Insurance Supervisors\u0027 2026 annual conference. Discussions addressed the transformative effects of artificial intelligence, associated emerging risks and their implications for insurance supervision. The report describes a supervisory-policy discussion rather than an enacted requirement.",
+                                        "query_ids":  [
+                                                          "regulatory-authoritative-media"
+                                                      ],
+                                        "languages":  [
+                                                          "English and Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.xinhuanet.com/fortune/20261112/105bf6af562c4ac6aacde94442df88bf/c.html",
+                                                                 "title":  "IAIS annual conference in Hong Kong examines AI-related transformation and emerging supervisory risks",
+                                                                 "configuration_id":  "authoritative-media",
+                                                                 "source_tier":  "authoritative_media",
+                                                                 "source_type":  "state_media",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "authoritative-media",
+                                        "source_tier":  "authoritative_media",
+                                        "source_type":  "state_media",
+                                        "source_market":  "mainland_china",
+                                        "market":  "Hong Kong; Global insurance sector",
+                                        "entities":  [
+                                                         "International Association of Insurance Supervisors",
+                                                         "Hong Kong Insurance Authority"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-df4ca20ad44b",
+                                        "title":  "MAS Sets Out Transition- and Resilience-Finance Priorities at COP31",
+                                        "publisher":  "Monetary Authority of Singapore",
+                                        "published_date":  "2026-11-11",
+                                        "grounded_note":  "MAS Chief Sustainability Officer Abigail Ng identified transition finance and adaptation and resilience as priorities for mobilising capital into Asian projects. She reported that the Singapore Sustainable Finance Association had released a second edition of the Singapore-Asia Taxonomy, updating transition activities in energy, maritime, data centres, and iron and steel, with greater emphasis on mitigation outcomes and expanded guidance on transition-enabling activities and taxonomy-aligned equity financing. The remarks described policy direction and market frameworks for financial institutions, insurers and investors, rather than a binding supervisory requirement.",
+                                        "query_ids":  [
+                                                          "regulatory-singapore-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.mas.gov.sg/news/speeches/2026/from-execution-to-impact---financing-asias-transition-and-resilience",
+                                                                 "title":  "MAS Sets Out Transition- and Resilience-Finance Priorities at COP31",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "singapore",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "singapore",
+                                        "market":  "Singapore and Asia",
+                                        "entities":  [
+                                                         "Monetary Authority of Singapore",
+                                                         "Abigail Ng",
+                                                         "Singapore Sustainable Finance Association",
+                                                         "Singapore-Asia Taxonomy",
+                                                         "COP31"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "in_window",
+                                        "eligible_for_brief":  true,
+                                        "ineligibility_reason":  null,
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-fe4ae4e58ef7",
+                                        "title":  "Singapore Launches SPIRE Asia Programme to Strengthen Climate Resilience in Southeast Asia’s Agri-Food Sector",
+                                        "publisher":  "Monetary Authority of Singapore",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "Singapore launched the SPIRE Asia Programme to convert Southeast Asian agri-food climate-resilience needs into investible projects and mobilise private capital. The programme combines a climate and investment data platform, a market-development facility to aggregate and prepare projects, and a blended-finance fund targeting up to US$500 million for regional adaptation investments across the agri-food value chain. It was jointly developed by the National Climate Change Secretariat, MAS and Enterprise Singapore and creates a potential investment channel for insurers and other institutional investors rather than a binding regulatory requirement.",
+                                        "query_ids":  [
+                                                          "regulatory-singapore-policy-forums"
+                                                      ],
+                                        "languages":  [
+                                                          "English"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.mas.gov.sg/news/media-releases/2026/singapore-launches-spire-asia-programme",
+                                                                 "title":  "Singapore Launches SPIRE Asia Programme to Strengthen Climate Resilience in Southeast Asia’s Agri-Food Sector",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "regulator",
+                                                                 "market":  "singapore",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "regulator",
+                                        "source_market":  "singapore",
+                                        "market":  "Singapore and Southeast Asia",
+                                        "entities":  [
+                                                         "Monetary Authority of Singapore",
+                                                         "National Climate Change Secretariat",
+                                                         "Enterprise Singapore",
+                                                         "SPIRE Asia Programme",
+                                                         "Grace Fu"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "informational",
+                                        "subject_type":  "regulator",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "out_of_window",
+                                        "eligible_for_brief":  false,
+                                        "ineligibility_reason":  "outside_brief_window",
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca"
+                                                        ]
+                                    },
+                                    {
+                                        "source_item_id":  "src-9e357718533a",
+                                        "title":  "Insurance association publishes model medical-insurance clauses and first recommended commercial-health drug list",
+                                        "publisher":  "Insurance Association of China",
+                                        "published_date":  "2026-11-10",
+                                        "grounded_note":  "The Insurance Association of China published model clauses for short-term general medical insurance, long-term general medical insurance and city-customized commercial medical insurance, alongside the first recommended commercial health insurance drug and medical-device list. The clauses standardize 24 common definitions and address coverage, payment standards, renewal conditions, exclusions, claims materials and service timelines; they also allow appropriately broader provider access for qualifying emergency and critical treatment. The accompanying list contains 58 recommended drugs and devices, including 32 products outside basic medical insurance, and is designed for specified outpatient drug and device coverage under the short- and long-term model products.",
+                                        "query_ids":  [
+                                                          "regulatory-china-policy-zh"
+                                                      ],
+                                        "languages":  [
+                                                          "Simplified Chinese"
+                                                      ],
+                                        "source_links":  [
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/11/10/art_22_109383.html",
+                                                                 "title":  "Insurance association publishes model medical-insurance clauses and first recommended commercial-health drug list",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             },
+                                                             {
+                                                                 "url":  "https://www.iachina.cn/art/2026/11/10/art_94_109389.html",
+                                                                 "title":  "Insurance association publishes model medical-insurance clauses and first recommended commercial-health drug list",
+                                                                 "configuration_id":  "regulatory-official",
+                                                                 "source_tier":  "primary",
+                                                                 "source_type":  "association",
+                                                                 "market":  "mainland_china",
+                                                                 "url_specificity":  "specific_article"
+                                                             }
+                                                         ],
+                                        "configuration_id":  "regulatory-official",
+                                        "source_tier":  "primary",
+                                        "source_type":  "association",
+                                        "source_market":  "mainland_china",
+                                        "market":  "mainland_china",
+                                        "entities":  [
+                                                         "Insurance Association of China",
+                                                         "National Financial Regulatory Administration",
+                                                         "China Association of Actuaries"
+                                                     ],
+                                        "topic":  "government_regulatory",
+                                        "signal_type":  "guidance",
+                                        "subject_type":  "industry",
+                                        "content_type":  "regulatory",
+                                        "event_scope":  "market_sector",
+                                        "url_specificity":  "specific_article",
+                                        "source_quality_note":  "At least one native citation appears to target a specific article or release.",
+                                        "freshness_status":  "out_of_window",
+                                        "eligible_for_brief":  false,
+                                        "ineligibility_reason":  "outside_brief_window",
+                                        "source_runs":  [
+                                                            "poc-20261116T053701Z-6bafca",
+                                                            "poc-20261116T054708Z-81406e"
+                                                        ]
+                                    }
+                                ],
+    "events":  [
+                   {
+                       "title":  "Mainland China expands national and commercial insurance drug lists",
+                       "published_date":  "2026-11-14",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-31254896e88e",
+                                               "src-83cdd9b381bd"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23385.html",
+                                                "title":  "Mainland China publishes 2026 basic-medical and commercial health-insurance innovative-drug lists",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "government",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_53_23387.html",
+                                                "title":  "Mainland China publishes 2026 basic-medical and commercial health-insurance innovative-drug lists",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "government",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "China standardises commercial medical-insurance terms, pricing and data",
+                       "published_date":  "2026-11-13",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-d6e20bdb2ac8",
+                                               "src-9e357718533a",
+                                               "src-c5bf4ecf7fa9"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eCin\u0026id=97566",
+                                                "title":  "Insurance Association of China introduces model clauses for commercial medical insurance",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.iachina.cn/art/2026/11/10/art_22_109383.html",
+                                                "title":  "Insurance Industry Issues Model Commercial Medical Insurance Clauses and First Recommended Drug Coverage List",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "association",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eCin\u0026id=97564",
+                                                "title":  "Chinese insurance organisations launch linked initiatives to standardise commercial health insurance",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "NFRA Tightens Property-Insurer Expense Governance",
+                       "published_date":  "2026-11-13",
+                       "decision":  "included",
+                       "attention_level":  "high",
+                       "source_item_ids":  [
+                                               "src-286f166e988e",
+                                               "src-8a915eaea0ee"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1279049\u0026itemId=928",
+                                                "title":  "NFRA strengthens property insurers’ expense-allocation governance and system controls",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=1279049\u0026generaltype=1\u0026itemId=861",
+                                                "title":  "Mainland China regulator strengthens expense-allocation controls for property insurers",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "China Signals Deeper Commercial Health-Insurance Integration",
+                       "published_date":  "2026-11-14",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-553a68b64fd0"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23389.html",
+                                                "title":  "Healthcare-security regulator sets out priorities for innovation funding and commercial medical insurance integration",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "government",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "NFRA plans overhaul of insurance leadership qualification rules",
+                       "published_date":  "2026-11-13",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-e9f02392c2e2"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eCin\u0026id=97568",
+                                                "title":  "NFRA plans overhaul of qualification rules for insurance-company directors and senior personnel",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "FWD issues record US$318 million individual life policy",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-94fcfbcf580a"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eDaily\u0026id=97537",
+                                                "title":  "FWD issues US$318 million life policy for ultra-high-net-worth wealth and legacy planning",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "media",
+                                                "market":  "asia",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong Forum Sets Insurance Resilience Priorities",
+                       "published_date":  "2026-11-13",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-5499fd679a2f"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.ia.org.hk/tc/infocenter/press_releases/20261113.html",
+                                                "title":  "Asian Insurance Forum sets out resilience and risk-prevention priorities for the insurance sector",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "AIA New Zealand Digitises Police Group Scheme",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-a96fbe8bd048"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.aia.co.nz/en/about-aia/media-centre/press-releases/2026/nz-police-association-group-insurance-scheme-transformation-reaches-final-milestone.html",
+                                                "title":  "NZ Police Association Group Insurance scheme transformation reaches final milestone",
+                                                "configuration_id":  "aia-primary",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "new_zealand",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong IA sets cross-border retirement and climate priorities",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-ac72b73afa6b"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://news.rthk.hk/rthk/ch/component/k2/1877516-20261112.htm",
+                                                "title":  "Hong Kong Insurance Authority outlines healthcare-financing, cross-border retirement and climate-model priorities",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "public_media",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong advances insurance talent, captives and ILS",
+                       "published_date":  "2026-11-12",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-f29630b6a75b"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://news.rthk.hk/rthk/ch/component/k2/1877498-20261112.htm",
+                                                "title":  "Hong Kong sets insurance-talent, captive-insurance and insurance-linked securities priorities",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "public_media",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "MAS backs updated Singapore-Asia transition taxonomy",
+                       "published_date":  "2026-11-11",
+                       "decision":  "included",
+                       "attention_level":  "medium",
+                       "source_item_ids":  [
+                                               "src-df4ca20ad44b"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.mas.gov.sg/news/speeches/2026/from-execution-to-impact---financing-asias-transition-and-resilience",
+                                                "title":  "MAS outlines transition-finance and resilience priorities, including an updated Singapore-Asia Taxonomy",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "singapore",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Ping An provides integrated insurance programme for APEC 2026",
+                       "published_date":  "2026-11-12",
+                       "decision":  "low_not_supplemented",
+                       "attention_level":  "low",
+                       "reason":  "This is a sponsorship-linked insurance programme. The merged brief already contains eleven High or Medium events, so no Low supplement is required.",
+                       "source_item_ids":  [
+                                               "src-c42b6d0e803e"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://group.pingan.com/media/news/2026/pingan-named-official-sponsor-of-APEC-2026.html",
+                                                "title":  "Ping An named official sponsor of APEC 2026 and provides dedicated insurance programme",
+                                                "configuration_id":  "corporate-exchange",
+                                                "source_tier":  "primary",
+                                                "source_type":  "company",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Hong Kong hosts IAIS conference on AI and protection gaps",
+                       "published_date":  "2026-11-12",
+                       "decision":  "low_not_supplemented",
+                       "attention_level":  "low",
+                       "reason":  "The announcement describes a conference agenda without a new rule or implementation commitment. No Low supplement is required after retaining all High and Medium events.",
+                       "source_item_ids":  [
+                                               "src-a1016dc4d4c0",
+                                               "src-16751df4c2f4"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca",
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.ia.org.hk/tc/infocenter/press_releases/20261112.html",
+                                                "title":  "Hong Kong hosts the 2026 IAIS Annual Conference focused on interconnected insurance risks",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "hong_kong",
+                                                "url_specificity":  "specific_article"
+                                            },
+                                            {
+                                                "url":  "https://www.xinhuanet.com/fortune/20261112/105bf6af562c4ac6aacde94442df88bf/c.html",
+                                                "title":  "IAIS annual conference in Hong Kong examines AI-related transformation and emerging supervisory risks",
+                                                "configuration_id":  "authoritative-media",
+                                                "source_tier":  "authoritative_media",
+                                                "source_type":  "state_media",
+                                                "market":  "mainland_china",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "IFSCA grants continued validity to intermediary registrations",
+                       "published_date":  "2026-11-12",
+                       "decision":  "low_not_supplemented",
+                       "attention_level":  "low",
+                       "reason":  "The change is limited to intermediaries in a specialised Indian financial-centre framework. No Low supplement is required after retaining all High and Medium events.",
+                       "source_item_ids":  [
+                                               "src-f8dd05fe286c"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T054708Z-81406e"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://ifsca.gov.in/CommonDirect/DownloadFile?fileName=2026_11_12_IIIO_Circular___Validity_of_CoR_20261112_0615.pdf\u0026id=850da50e42b9c192894a42a7d2df2994",
+                                                "title":  "IFSCA clarifies continued validity of IFSC insurance intermediary registrations following insurance-law amendments",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "india",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   },
+                   {
+                       "title":  "Singapore launches SPIRE Asia climate-resilience platform",
+                       "published_date":  "2026-11-10",
+                       "decision":  "low_not_supplemented",
+                       "attention_level":  "low",
+                       "reason":  "The programme may create an investment pipeline, but the retained source does not establish insurer-specific participation terms. No Low supplement is required.",
+                       "source_item_ids":  [
+                                               "src-fe4ae4e58ef7"
+                                           ],
+                       "source_runs":  [
+                                           "poc-20261116T053701Z-6bafca"
+                                       ],
+                       "source_links":  [
+                                            {
+                                                "url":  "https://www.mas.gov.sg/news/media-releases/2026/singapore-launches-spire-asia-programme",
+                                                "title":  "Singapore Launches SPIRE Asia Programme to Strengthen Climate Resilience in Southeast Asia’s Agri-Food Sector",
+                                                "configuration_id":  "regulatory-official",
+                                                "source_tier":  "primary",
+                                                "source_type":  "regulator",
+                                                "market":  "singapore",
+                                                "url_specificity":  "specific_article"
+                                            }
+                                        ]
+                   }
+               ],
+    "disclaimer":  "This is an offline merge of two Bing-grounded live runs. Native source URLs were retained, but source content, publication dates and applicability were not independently verified. The first run had three timed-out searches and the merged result is not exhaustive."
+}
