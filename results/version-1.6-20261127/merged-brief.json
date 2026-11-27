@@ -1,0 +1,631 @@
+﻿{
+    "schema_version":  "merged-brief-v1.0.0",
+    "merge_id":  "merged-poc-20261127T090131Z",
+    "status":  "partial",
+    "generated_at":  "2026-11-27T09:01:31.3934906+00:00",
+    "rule":  {
+                 "rule_id":  "asia-executive-news",
+                 "version":  "1.6.0",
+                 "sha256":  "4551bc4511b2242c828da75050c19b6976dac845bd6137458c38127dd84b78f7"
+             },
+    "source_runs":  [
+                        {
+                            "run_id":  "poc-20261127T084422Z-588de9",
+                            "search_status":  "partial",
+                            "queries_succeeded":  12,
+                            "queries_failed":  0,
+                            "all_news_total":  40,
+                            "eligible_sources":  10,
+                            "brief_items":  10,
+                            "search_tokens":  367519,
+                            "summary_status":  "succeeded",
+                            "summary_tokens":  8232
+                        },
+                        {
+                            "run_id":  "poc-20261127T085202Z-090b1f",
+                            "search_status":  "partial",
+                            "queries_succeeded":  11,
+                            "queries_failed":  1,
+                            "all_news_total":  30,
+                            "eligible_sources":  10,
+                            "brief_items":  10,
+                            "search_tokens":  373168,
+                            "summary_status":  "succeeded",
+                            "summary_tokens":  8615
+                        }
+                    ],
+    "search_window":  {
+                          "start_date":  "2026-11-13",
+                          "end_date":  "2026-11-27",
+                          "timezone":  "Asia/Hong_Kong"
+                      },
+    "window":  {
+                   "start_date":  "2026-11-22",
+                   "end_date":  "2026-11-27",
+                   "timezone":  "Asia/Hong_Kong"
+               },
+    "comparison":  {
+                       "run_1_eligible_source_records":  10,
+                       "run_2_eligible_source_records":  10,
+                       "shared_source_item_ids":  5,
+                       "run_1_only_source_item_ids":  5,
+                       "run_2_only_source_item_ids":  5,
+                       "eligible_source_item_id_union":  15,
+                       "semantic_events_after_deduplication":  15,
+                       "selected_high":  3,
+                       "selected_medium":  9,
+                       "selected_low":  0,
+                       "selected_total":  12,
+                       "not_selected_low":  3,
+                       "known_total_tokens_both_runs":  757534,
+                       "usage_note":  "Known usage excludes any unreported processing associated with the timed-out regulatory-hong-kong-policy-forums request in the second run."
+                   },
+    "merge_method":  [
+                         "Merged two live runs with identical search and briefing windows.",
+                         "Deduplicated first by source_item_id and URL, then merged title variants describing the same event.",
+                         "Retained all twelve distinct High and Medium events found by either run.",
+                         "Applied the Rule Pack soft target after deduplication; no Low supplement was needed because High plus Medium exceeded ten.",
+                         "Kept three Low events in merged-all-news with explicit non-selection reasons.",
+                         "Corrected the SCMP MPF topic URL from specific_article to listing_page in the merged record.",
+                         "Did not fetch source pages or independently verify source content, dates or applicability."
+                     ],
+    "title":  "Merged AIA Group Executive Briefing | 22–27 November 2026",
+    "executive_summary":  "The merged view combines two live runs and retains twelve distinct High or Medium events after source and semantic deduplication. Three High items cover Taiwan fair-treatment assessment, IAIS capital reporting and disclosure standards, and AIA Hong Kong MPF portability. Nine Medium items cover AIA MPF fees, customer-value supervision, Taiwan management qualifications, Mainland China inclusive health insurance, new-energy-vehicle pricing and health-data applications, Hong Kong retirement needs and resilience priorities, and Asian insurer resolution planning. Three eligible Low events remain in merged All News but are not needed as supplements because the High and Medium set already exceeds the soft target of ten.",
+    "items":  [
+                  {
+                      "rank":  1,
+                      "attention_level":  "high",
+                      "signal_type":  "guidance",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-26",
+                      "publishers":  [
+                                         "Taiwan Financial Supervisory Commission"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.fsc.gov.tw/ch/home.jsp?dataserno=202611260002\u0026dtable=News\u0026id=96\u0026mcustomize=news_view.jsp\u0026parentpath=0%2C2",
+                                               "title":  "Taiwan sets 2028 fair-treatment assessment mechanism covering 37 insurers",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "regulator",
+                                               "market":  "taiwan",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-2d3e6db5ca1d"
+                                          ],
+                      "title":  "Taiwan sets board-weighted fair-treatment assessment for 37 insurers",
+                      "summary":  "Taiwan’s Financial Supervisory Commission published the fair-treatment assessment mechanism to be applied in calendar year 2028, based on insurer conduct during 2027. The 130-point framework covers 20 life insurers and 17 property insurers, combining ten customer-treatment principles with a separate assessment of board commitment and action. Inspection findings, routine supervisory issues and failures to remedy previous deficiencies can reduce scores.",
+                      "detail_bullets":  [
+                                             "Ten fair-treatment principles account for 100 points, while board-level commitment and action account for 30 points.",
+                                             "Insurance-specific bonus factors include inclusive-insurance workshops, designated-contact services for life policies and preferential policy-loan relief.",
+                                             "The framework recognises measures for Indigenous people, new immigrants and other customer groups, as well as regulator-approved trials that improve consumer outcomes."
+                                         ],
+                      "potential_impact":  "The mechanism potentially raises the strategic importance of demonstrable board oversight, remediation effectiveness and inclusive customer practices for insurers operating in Taiwan, with possible reputational and supervisory consequences from relative assessment outcomes.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Second-run-only selected event."
+                  },
+                  {
+                      "rank":  2,
+                      "attention_level":  "high",
+                      "signal_type":  "final_rule",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-23",
+                      "publishers":  [
+                                         "International Association of Insurance Supervisors (IAIS)",
+                                         "International Association of Insurance Supervisors"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.iais.org/2026/11/the-iais-publishes-final-version-of-its-ics-related-comframe-material-on-supervisory-reporting-and-public-disclosure/",
+                                               "title":  "IAIS finalises ICS-related ComFrame standards on supervisory reporting and public disclosure",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "international_body",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           },
+                                           {
+                                               "url":  "https://www.iais.org/uploads/2026/11/IAIS-ICPs-and-ComFrame-November-2026.pdf",
+                                               "title":  "IAIS finalises ICS-related ComFrame standards on supervisory reporting and public disclosure",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "international_body",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           },
+                                           {
+                                               "url":  "https://www.iais.org/uploads/2026/11/ICS-ComFrame-standards-resolution-of-public-consultation-comments.pdf",
+                                               "title":  "IAIS finalises ICS-related ComFrame reporting and public-disclosure standards",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "international_body",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-15adff5be253"
+                                          ],
+                      "title":  "IAIS finalises ICS reporting and disclosure standards",
+                      "summary":  "On 23 November 2026, the IAIS published final ComFrame material covering Insurance Capital Standard supervisory reporting under ICP CF 9.4 and ICS public disclosure under ICP CF 20.10. The changes update the framework used to supervise internationally active insurance groups and follow a public consultation that closed in February 2026. A stakeholder webinar was scheduled for 3 December 2026.",
+                      "detail_bullets":  [
+                                             "The final package addresses both confidential supervisory reporting and public disclosure of ICS-related information.",
+                                             "A new paragraph 47 was added to the ComFrame Assessment Methodology.",
+                                             "The material applies within the ComFrame architecture for internationally active insurance groups rather than being a general local capital rule for every insurer."
+                                         ],
+                      "potential_impact":  "The final standards may affect the scope, consistency and governance of group-level capital reporting and external disclosure for internationally active insurers, including the comparability of capital information across jurisdictions.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9",
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Selected in both runs; retained the final-rule framing from the first run and added the consultation-resolution source from the second run."
+                  },
+                  {
+                      "rank":  3,
+                      "attention_level":  "high",
+                      "signal_type":  "final_rule",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-23",
+                      "publishers":  [
+                                         "AIA Company (Trustee) Limited"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.aia.com.hk/content/dam/hk/pdf/help-and-support/phase-one-full-portability_EN.pdf",
+                                               "title":  "AIA MPF scheme implements phase-one full portability for employer mandatory contributions",
+                                               "configuration_id":  "aia-primary",
+                                               "source_tier":  "primary",
+                                               "source_type":  "company",
+                                               "market":  "hong_kong",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-7586953b61bd"
+                                          ],
+                      "title":  "AIA MPF implements phase-one full portability",
+                      "summary":  "AIA Company (Trustee) Limited notified members and participating employers that phase-one full portability for AIA MPF – Prime Value Choice will take effect on 21 December 2026. Eligible employees may transfer all accrued benefits attributable to their current employer’s mandatory contributions to a nominated personal account in another registered scheme, excluding an employer-sponsored scheme. The new entitlement supplements existing portability for employee mandatory contributions.",
+                      "detail_bullets":  [
+                                             "Phase one applies to eligible employees whose current employment began on or after 1 May 2025.",
+                                             "Transfers of employer mandatory-contribution benefits are permitted once per calendar year.",
+                                             "Employer-funded and employee-funded benefit categories may be transferred together or separately."
+                                         ],
+                      "potential_impact":  "The expanded transfer right could increase member mobility and competitive pressure over retained MPF assets, while changing transaction volumes and administration requirements for AIA’s Hong Kong trustee operations.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  "Includes AIA-issued or AIA-affiliated source material; this is not independent media confirmation.",
+                      "source_runs":  [
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Second-run-only selected event."
+                  },
+                  {
+                      "rank":  4,
+                      "attention_level":  "medium",
+                      "signal_type":  "product_distribution",
+                      "content_type":  "corporate",
+                      "published_date":  "2026-11-23",
+                      "publishers":  [
+                                         "AIA Company (Trustee) Limited"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.aia.com.hk/content/dam/hk/pdf/help-and-support/change-of-auditor-registered-office-address-fee-reduction_EN.pdf",
+                                               "title":  "AIA MPF – Prime Value Choice announces further fund-fee reductions and operator changes",
+                                               "configuration_id":  "aia-primary",
+                                               "source_tier":  "primary",
+                                               "source_type":  "company",
+                                               "market":  "hong_kong",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-417a8d3e56db"
+                                          ],
+                      "title":  "AIA reduces fees for Hong Kong MPF funds",
+                      "summary":  "AIA Company (Trustee) Limited announced further fee reductions within AIA MPF – Prime Value Choice. Aggregate management fees for the Manager’s Choice Fund and Green Fund will fall from 1 December 2026 following lower investment-manager fees. The company-issued notice also records an earlier reduction in the scheme’s eMPF administration fee, which lowered aggregate management fees across constituent funds.",
+                      "detail_bullets":  [
+                                             "The eMPF administration fee decreased from 0.37% to 0.29% per annum effective 1 April 2026.",
+                                             "The notice also reports changes involving the scheme auditor and the trustee’s registered office.",
+                                             "AIA stated that the changes do not prejudice the rights or interests of existing members or participating employers."
+                                         ],
+                      "potential_impact":  "Lower charges can improve disclosed customer value and price competitiveness within Hong Kong’s MPF market, while reducing fee revenue associated with the affected funds and scheme administration.",
+                      "topic":  "external_environment",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  "Includes AIA-issued or AIA-affiliated source material; this is not independent media confirmation.",
+                      "source_runs":  [
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Second-run-only selected event."
+                  },
+                  {
+                      "rank":  5,
+                      "attention_level":  "medium",
+                      "signal_type":  "guidance",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-25",
+                      "publishers":  [
+                                         "International Association of Insurance Supervisors",
+                                         "International Association of Insurance Supervisors (IAIS)"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.iais.org/2026/11/iais-publishes-issues-paper-on-customers-receiving-value-from-insurance-products/",
+                                               "title":  "IAIS issues supervisory paper on customers receiving value from insurance products",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "international_body",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-726bea6583bf"
+                                          ],
+                      "title":  "IAIS defines supervisory considerations for insurance customer value",
+                      "summary":  "The IAIS issued a non-binding Issues Paper identifying practices that can reduce the value customers receive from insurance products. It highlights unsuitable products, pricing problems, tied or bundled sales, commissions, conflicts of interest and complex purchasing decisions. The paper also describes value-enhancing product, claims and protection features and provides illustrative supervisory approaches and indicators.",
+                      "detail_bullets":  [
+                                             "Value-enhancing practices include customer-centric claims handling, flexibility, portability and downside protection.",
+                                             "The paper connects customer outcomes with product design, pricing and distribution arrangements rather than treating value as a price-only measure.",
+                                             "IAIS scheduled a public discussion on the paper for 10 December 2026."
+                                         ],
+                      "potential_impact":  "The paper could influence how Asian supervisors evaluate product governance, distribution incentives, claims outcomes and ongoing customer value, even where it is not incorporated into binding local requirements.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9",
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Selected in both runs; retained one semantic event."
+                  },
+                  {
+                      "rank":  6,
+                      "attention_level":  "medium",
+                      "signal_type":  "final_rule",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-24",
+                      "publishers":  [
+                                         "Financial Supervisory Commission Taiwan",
+                                         "Taiwan Financial Supervisory Commission"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.fsc.gov.tw/ch/home.jsp?dataserno=202611240001\u0026dtable=News\u0026id=96\u0026mcustomize=news_view.jsp\u0026parentpath=0%2C3",
+                                               "title":  "Taiwan expands qualifying professional backgrounds for insurance-company managers",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "regulator",
+                                               "market":  "taiwan",
+                                               "url_specificity":  "specific_article"
+                                           },
+                                           {
+                                               "url":  "https://www.ib.gov.tw/ch/home.jsp?dataserno=202611200002\u0026dtable=Law\u0026id=45\u0026mcustomize=onemessages_view.jsp\u0026parentpath=0%2C3",
+                                               "title":  "Taiwan expands qualifying professional backgrounds for insurance-company managers",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "regulator",
+                                               "market":  "taiwan",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-274e503c3b80"
+                                          ],
+                      "title":  "Taiwan broadens qualification routes for insurance managers",
+                      "summary":  "Taiwan’s Financial Supervisory Commission explained amendments issued on 20 November 2026 to the qualification and concurrent-position rules for insurance-company responsible persons. The amendment replaces a fixed statutory list with a requirement that proposed vice presidents, assistant vice presidents, managers and equivalent officers have at least ten years of experience in a regulator-designated specialised field. The related interpretation took effect on 22 November 2026.",
+                      "detail_bullets":  [
+                                             "Existing designated fields include information technology, technology, law, e-commerce, digital economy, financial accounting and human resources.",
+                                             "The interpretation adds medicine, investment, marketing, real estate and sustainable economy as qualifying fields.",
+                                             "Eligibility remains dependent on the ten-year experience threshold and designation of the relevant specialisation by the regulator."
+                                         ],
+                      "potential_impact":  "The broader qualification framework potentially expands the pool of candidates for regulated management roles and facilitates the appointment of executives with health, investment, sustainability and commercial expertise in Taiwan’s insurance sector.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9",
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Selected in both runs; retained the card carrying both regulator links."
+                  },
+                  {
+                      "rank":  7,
+                      "attention_level":  "medium",
+                      "signal_type":  "macro_market",
+                      "content_type":  "market_risk",
+                      "published_date":  "2026-11-27",
+                      "publishers":  [
+                                         "Asia Insurance Review"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article/id/97713/Type/eCin/Number-of-commercial-inclusive-health-insurance-schemes-slows-to-a-trickle",
+                                               "title":  "Expansion of China\u0027s commercial inclusive health-insurance schemes slows after exceeding 300 products",
+                                               "configuration_id":  "authoritative-media",
+                                               "source_tier":  "authoritative_media",
+                                               "source_type":  "media",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-46c905057c86"
+                                          ],
+                      "title":  "China’s inclusive health-insurance expansion begins to slow",
+                      "summary":  "China’s city-level supplemental and inclusive medical-insurance segment, commonly known as huiminbao, has grown to more than 300 products since wider promotion began in 2020. The report says the period of rapid growth in the number of schemes is drawing to a close. This indicates a shift in a healthcare-financing segment involving commercial insurers and local medical-protection arrangements.",
+                      "detail_bullets":  [
+                                             "Huiminbao schemes supplement existing medical protection at the city level and involve commercial-insurance participation.",
+                                             "The reported change concerns slower growth in the number of schemes rather than evidence that the segment is contracting.",
+                                             "The market has moved from early proliferation to a more mature stage after six years of wider promotion."
+                                         ],
+                      "potential_impact":  "A maturing market may shift competitive emphasis from launching new city schemes toward sustainable pricing, participation, claims management, service differentiation and integration with local healthcare systems.",
+                      "topic":  "external_environment",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9"
+                                      ],
+                      "merge_note":  "First-run-only selected event."
+                  },
+                  {
+                      "rank":  8,
+                      "attention_level":  "medium",
+                      "signal_type":  "informational",
+                      "content_type":  "market_risk",
+                      "published_date":  "2026-11-27",
+                      "publishers":  [
+                                         "Asia Insurance Review"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article/id/97711/Type/eCin/NEV-insurance-pricing-to-become-more-precise-with-vehicle-classification-system",
+                                               "title":  "China stakeholders support a comprehensive vehicle-classification system for more precise NEV insurance pricing",
+                                               "configuration_id":  "authoritative-media",
+                                               "source_tier":  "authoritative_media",
+                                               "source_type":  "media",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-60ca107ae28a"
+                                          ],
+                      "title":  "China stakeholders back granular NEV insurance classification",
+                      "summary":  "Industry stakeholders reached consensus on the need for a comprehensive vehicle-classification system to support more sophisticated pricing of new-energy-vehicle insurance in Mainland China. The proposed direction would enable finer risk segmentation across different vehicle characteristics. The report does not establish that a binding regulatory requirement has been enacted.",
+                      "detail_bullets":  [
+                                             "The initiative is directed at improving insurance pricing rather than establishing a general vehicle-registration taxonomy.",
+                                             "A more granular classification could distinguish risk characteristics that are not adequately captured by existing categories.",
+                                             "The reported consensus represents industry direction and not a final rule or specified implementation timetable."
+                                         ],
+                      "potential_impact":  "More precise classification could alter underwriting models, premium differentiation and portfolio economics in China’s NEV insurance market, potentially reducing cross-subsidisation between materially different vehicle risks.",
+                      "topic":  "external_environment",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9"
+                                      ],
+                      "merge_note":  "First-run-only selected event."
+                  },
+                  {
+                      "rank":  9,
+                      "attention_level":  "medium",
+                      "signal_type":  "informational",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-25",
+                      "publishers":  [
+                                         "National Healthcare Security Administration"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.nhsa.gov.cn/art/2026/11/25/art_14_23527.html",
+                                               "title":  "National Healthcare Security Administration advanced health-insurance data applications involving financial insurance",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "government",
+                                               "market":  "mainland_china",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-b848663253e1"
+                                          ],
+                      "title":  "China advances healthcare-data applications involving insurers",
+                      "summary":  "The National Healthcare Security Administration and Beijing Municipal Government concluded the 2026 National Smart Healthcare Security Competition, designed to move healthcare-security data and technology applications into operational use. The programme included financial insurance among 12 application fields, and 21 projects signed cooperation intentions with financial institutions, healthcare-security administrations, hospitals and other participants. The programme did not establish binding regulatory requirements.",
+                      "detail_bullets":  [
+                                             "Participating teams received de-identified healthcare-security data from eight regions and medical data from 20 Beijing hospitals.",
+                                             "Six categories of related industry data were also made available for project development.",
+                                             "Other application fields included platform-economy and charitable-assistance use cases, indicating a broader healthcare ecosystem focus."
+                                         ],
+                      "potential_impact":  "The initiative could expand the practical use of public healthcare and medical data in insurance analytics, service design and institutional partnerships, subject to the governance and commercial terms of subsequent collaborations.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9",
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Selected in both runs; retained Medium because the first run identified sector-level insurance analytics and partnership implications."
+                  },
+                  {
+                      "rank":  10,
+                      "attention_level":  "medium",
+                      "signal_type":  "informational",
+                      "content_type":  "research_thought_leadership",
+                      "published_date":  "2026-11-26",
+                      "publishers":  [
+                                         "Asia Insurance Review"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?Type=eDaily\u0026id=97692",
+                                               "title":  "Hong Kong affluent investors report a US$1.19 million retirement-savings target and a substantial funding gap",
+                                               "configuration_id":  "authoritative-media",
+                                               "source_tier":  "authoritative_media",
+                                               "source_type":  "media",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-31afe135aacc"
+                                          ],
+                      "title":  "Hong Kong affluent investors report widening retirement needs",
+                      "summary":  "HSBC’s Modern Wealth Report found that affluent Hong Kong investors’ average retirement-savings target increased by 7% from 2025 to US$1.19 million. Respondents had accumulated an average of 45% of that target, while 37% identified healthcare needs as a leading financial priority. Seventy-seven per cent expected to leave work gradually or flexibly rather than retire abruptly.",
+                      "detail_bullets":  [
+                                             "The underlying survey covered 9,993 affluent and high-net-worth investors across ten markets.",
+                                             "The reported Hong Kong funding position implies average accumulated savings of less than half the stated retirement target.",
+                                             "Flexible or phased retirement expectations indicate that retirement income needs may extend across a longer transition from employment."
+                                         ],
+                      "potential_impact":  "The findings point to potential demand for retirement accumulation, health protection and flexible income solutions tailored to affluent Hong Kong customers facing sizeable self-reported funding gaps.",
+                      "topic":  "external_environment",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T084422Z-588de9"
+                                      ],
+                      "merge_note":  "First-run-only selected event."
+                  },
+                  {
+                      "rank":  11,
+                      "attention_level":  "medium",
+                      "signal_type":  "informational",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-27",
+                      "publishers":  [
+                                         "South China Morning Post — Paid Post produced by the Hong Kong Insurance Authority"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.scmp.com/presented/news/hong-kong/topics/asian-insurance-forum-2026/article/3375690/crafting-resilience-blueprint-amid-polycrisis-asian-insurance-forum-2026",
+                                               "title":  "Hong Kong Insurance Authority forum sets resilience and protection-gap priorities",
+                                               "configuration_id":  "authoritative-media",
+                                               "source_tier":  "authoritative_media",
+                                               "source_type":  "media",
+                                               "market":  "greater_china",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-819a4d6ed0fd"
+                                          ],
+                      "title":  "Hong Kong forum sets resilience and protection-gap priorities",
+                      "summary":  "At the Asian Insurance Forum 2026 on 13 November, Hong Kong Insurance Authority Chairman Stephen Yiu called for insurers to extend their role beyond claims payment and recovery support toward loss prevention and adaptation. Financial Secretary Paul Chan highlighted cross-border regulatory and industry collaboration to close protection gaps and strengthen Hong Kong as an international risk-management centre under China’s 15th Five-Year Plan. The priorities were reported in an Insurance Authority-sponsored paid post and do not constitute binding rules.",
+                      "detail_bullets":  [
+                                             "The forum was held alongside a week of International Association of Insurance Supervisors meetings in Hong Kong.",
+                                             "Yiu linked resilience to asset-liability management, climate readiness, digital infrastructure and underwriting discipline.",
+                                             "Chan positioned closer cross-border collaboration as part of Hong Kong’s wider risk-management-centre strategy."
+                                         ],
+                      "potential_impact":  "The stated direction could shape future market initiatives around preventive insurance, climate resilience, digital capabilities and cross-border risk solutions, with potential implications for product design and Hong Kong’s regional insurance role.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Second-run-only selected event."
+                  },
+                  {
+                      "rank":  12,
+                      "attention_level":  "medium",
+                      "signal_type":  "informational",
+                      "content_type":  "regulatory",
+                      "published_date":  "2026-11-23",
+                      "publishers":  [
+                                         "Financial Stability Board"
+                                     ],
+                      "source_links":  [
+                                           {
+                                               "url":  "https://www.fsb.org/2026/11/fsb-publishes-2026-list-of-insurers-subject-to-resolution-standards/",
+                                               "title":  "FSB expands annual list of insurers subject to resolution-planning standards",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "international_body",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           },
+                                           {
+                                               "url":  "https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/crisis-management-and-resolution/insurers-subject-to-resolution-standards/",
+                                               "title":  "FSB expands annual list of insurers subject to resolution-planning standards",
+                                               "configuration_id":  "regulatory-official",
+                                               "source_tier":  "primary",
+                                               "source_type":  "international_body",
+                                               "market":  "asia",
+                                               "url_specificity":  "specific_article"
+                                           }
+                                       ],
+                      "source_item_ids":  [
+                                              "src-cf76f48afee2"
+                                          ],
+                      "title":  "FSB expands insurer resolution-planning list in Asia",
+                      "summary":  "The Financial Stability Board published its 2026 list of insurers reported by national authorities as subject to resolution-planning and resolvability-assessment requirements consistent with Key Attributes 8–11. Seven Japanese insurance groups were added, increasing the list from 17 to 24 insurers and expanding the number of reporting jurisdictions from eight to nine. AXA Group remains on the list, while no other changes were reported.",
+                      "detail_bullets":  [
+                                             "The new entries include major Japanese life and general insurance groups.",
+                                             "National authorities report the insurers covered by relevant resolution-planning and resolvability-assessment requirements.",
+                                             "The additions broaden the framework’s Asian footprint without changing AXA Group’s existing status."
+                                         ],
+                      "potential_impact":  "The expansion signals wider application of structured recovery and resolution expectations to large Asian insurers and may contribute to greater supervisory focus on operational continuity, legal-entity structures and resolvability across the sector.",
+                      "topic":  "government_regulatory",
+                      "source_specificity":  "specific_article",
+                      "source_positioning":  null,
+                      "source_runs":  [
+                                          "poc-20261127T085202Z-090b1f"
+                                      ],
+                      "merge_note":  "Second-run-only selected event."
+                  }
+              ],
+    "excluded_events":  [
+                            {
+                                "title":  "Manulife reports MPF members rotating away from US equities",
+                                "published_date":  "2026-11-24",
+                                "source_item_ids":  [
+                                                        "src-0829f78203d7"
+                                                    ],
+                                "source_runs":  [
+                                                    "poc-20261127T084422Z-588de9"
+                                                ],
+                                "attention_level":  "low",
+                                "decision":  "low_not_supplemented",
+                                "reason":  "The evidence is limited to provider observations about customer switching, and the native citation is an SCMP topic listing page rather than an article-level URL. No Low supplement is required after retaining all High and Medium events.",
+                                "source_quality_correction":  "Corrected URL specificity from specific_article to listing_page in the merged record."
+                            },
+                            {
+                                "title":  "Singapore and China deepen financial and insurance supervisory cooperation",
+                                "published_date":  "2026-11-23",
+                                "source_item_ids":  [
+                                                        "src-a3de2343e610"
+                                                    ],
+                                "source_runs":  [
+                                                    "poc-20261127T084422Z-588de9",
+                                                    "poc-20261127T085202Z-090b1f"
+                                                ],
+                                "attention_level":  "low",
+                                "decision":  "low_not_supplemented",
+                                "reason":  "The insurance component is preliminary institutional cooperation without specified implementation obligations. No Low supplement is required."
+                            },
+                            {
+                                "title":  "China explains accounting effect on medical-insurance fund growth",
+                                "published_date":  "2026-11-24",
+                                "source_item_ids":  [
+                                                        "src-c2f87c879aaf"
+                                                    ],
+                                "source_runs":  [
+                                                    "poc-20261127T084422Z-588de9"
+                                                ],
+                                "attention_level":  "low",
+                                "decision":  "low_not_supplemented",
+                                "reason":  "The accounting explanation concerns public medical-insurance statistics and does not directly change commercial-insurer obligations. No Low supplement is required."
+                            }
+                        ],
+    "disclaimer":  "This is an offline merge of two Bing-grounded live runs. Native source URLs were retained, but source content, publication dates and applicability were not independently verified. The second run had one timed-out search and the merged result is not exhaustive."
+}
